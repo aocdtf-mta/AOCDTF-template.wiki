@@ -18,7 +18,18 @@ LaTeX est principalement utilisé dans le cadre scientifique et universitaire po
 LaTeX est l'outil indiqué pour la rédaction collaborative d'un gros volume de documents ayant la même mise en page, ce type de tâche n'est pas réalisable sur des logiciel de rédaction WYSIWYG tel que Microsoft Word.
 Un document rédigé sous LaTeX présente plusieurs _features_ listées (non exhaustivement) dans le [readme](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/README.md) de ce dépôt.
 
+La publication de documents sous LaTeX est réalisée en tandem par une équipe comprenant des programmeurs principalement issus du Corps de Métier des Technologies Associées (MTA), ainsi que des rédacteurs issus du métier pour lequel sera destiné tel ou tel document.
 
+### Rédacteur
+
+\'A la manière d'Aquis@v, des trames sous Microsoft sont remplies de contenus par des rédacteurs ne maitrisant pas forcément la programmation, qui les enverront aux programmeurs. Ainsi, tout un chacun pourra produire du contenu au sein de l'AOCDTF sans pour autant maitriser le langage LaTeX.
+
+### Programmeur
+
+Les programmeurs sous LaTeX seront issus des formations type BTS Electrotechnique car ce langage leur y sera enseignés, au même titre qu'on enseigne le langage _Ladder_. Conformément à la visée pédagogique voulue par l'institut des MTA, les étudiants pourront ainsi produire les divers documents demandés lors de ces formations (cours, dossier de fin d'étude...). Mais ils auront également le choix d'intégrer l'équipe de _publipostage_ interne à l'AOCDTF en vue d'alimenter les diverses formations de support pédagogiques qualitatifs.
+Ainsi, la démarche de production est interne à l'AOCDTF et les programmeurs pourront être mis aisément en relation avec les rédacteurs, ce qui peut fluidifier la publication de document.
+
+Un autre gros chantier à destination des rédacteurs sera la récupération et la mise à jours des cours d'Aquis@v eux aussi programmés sur LaTeX.
 
 
 # Pré-requis
