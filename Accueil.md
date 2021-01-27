@@ -31,32 +31,11 @@ Ainsi, la démarche de production est interne à l'AOCDTF et les programmeurs po
 Un autre gros chantier à destination des rédacteurs sera la récupération et la mise à jours des cours d'Aquis@v eux aussi programmés sur LaTeX.
 
 
-# Pré-requis
 
-0. Maitriser les bases de la programmation sous l'environnement LaTeX. Pour cela, prendre le temps de décrypter les codes **commentés avec soin** des cours déjà produits.
-Divers documents de tutoriel pour tous les niveaux sont disponibles dans la base de données, avec entre autre : 
-    - `base_de_donnees/latex/masson-fiches_latex/...`
-    - `base_de_donnees/latex/goulet-redaction_latex.pdf`
-    
-1. Se référer au dépôt [AOCDTF-package](https://github.com/aocdtf-mta/AOCDTF-package) pour l'installation de tous les packages et logiciels permettant d'initialiser sans accroc la compilation du canevas.
 
-2. Bien paramétrer l'éditeur Texmaker :
 
-<p float="left">
-  <img src="fichiers_github/set1.png" width="200" />
-  <img src="fichiers_github/set2.png" width="200" /> 
-  <img src="fichiers_github/set3.png" width="200" />
-</p>
 
-3. Cloner ce dépôt à l'aide de l'application GitKraken au préalablement installée, importer le dépôt et créer une nouvelle branche nommée "Branche-votrenom".
 
-# Initialisation de la programmation d'un nouveau cours
-
-1. Copier/coller initialement le template pour initialiser la création les supports de cours d'une formation en le renommant à cette formation et en l'important en nouveau dépôt sur Github.
-
-2. Initialiser la programmation d'une nouvelle matière et d'un nouveau cours en se référant à l'arborescence de fichiers issues du template
-
-3. Ajouter les informations relatives au cours en question dans les page de titre, couverture et autres informations.
 
 ## Rédaction de la programmation d'un nouveau cours
 
