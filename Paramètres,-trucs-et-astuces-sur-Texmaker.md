@@ -1,0 +1,79 @@
+Une fois l'environnement LaTeX bien pris en main suite à l'installation de TeXlive et Texmaker, il convient de s'assurer que la compilation du template AOCDTF s'effectue sans erreur.
+
+Pour utiliser de manière efficace et gagner du temps avec l'éditeur de texte [Texmaker](https://www.xm1math.net/texmaker/index_fr.html),
+quelques petites subtilités sont à connaître : 
+
+![](https://www.xm1math.net/texmaker/assets/portfolio/unicode.png) 
+
+L'éditeur de code peut encoder les caractères d'une large variété de langues
+***
+
+![](https://www.xm1math.net/texmaker/assets/portfolio/spell.png) 
+
+L'éditeur de code possède un dictionnaire de correction automatique, il convient de paramétrer celui-ci en français dans
+`Préférences > Editeur > dictionnaire`
+***
+
+![](https://www.xm1math.net/texmaker/assets/portfolio/folding.png) 
+
+Il est possible de masquer une partie du code pour faciliter la navigation dans celui-ci
+***
+
+![](https://www.xm1math.net/texmaker/assets/portfolio/completion.png) 
+
+L'éditeur de code auto-complète les instructions génériques et il est possible de personnaliser celles-ci avec les commandes nouvellement crées
+`Utilisateur > Personnaliser completion`
+***
+
+![](https://www.xm1math.net/texmaker/assets/portfolio/math.png) 
+
+Une bibliothèque de symboles mathématiques est intégrée à l'éditeur, ainsi que des commandes rapides pour la mise en forme du texte
+***
+
+![](https://www.xm1math.net/texmaker/assets/portfolio/structure.png) 
+
+L'éditeur permet d'afficher la structure du code pour faciliter la navigation entre plusieurs codes
+***
+
+![](https://www.xm1math.net/texmaker/assets/portfolio/master.png) 
+
+L'éditeur facilite un travail en mode "master" avec un code contenant plusieurs "sous-code", permettant d'alléger grandement les différentes programmations (ce mode est détaillé dans le chapitre suivant)
+***
+
+![](https://www.xm1math.net/texmaker/assets/portfolio/quickbuild.png) 
+
+Il faut paramétrer dans les préférences une compilation multiple afin de produire un PDF contenant une bibliographie mise à jour
+`Préférences > Compil rapide > PDFLaTeX + Bib(la)TeX + PDFLaTeX (x2) + Voir Pdf`
+***
+
+![](https://www.xm1math.net/texmaker/assets/portfolio/log.png) 
+
+Le _log_ d'erreur est dans la plupart des cas bien détaillé sur l'origine de l'erreur, cela peut éviter de s'arracher les cheveux sur une erreur introuvable
+***
+
+![](https://www.xm1math.net/texmaker/assets/portfolio/block.png) 
+
+Lors du codage d'un tableau (détaillé au chapitre XY), si celui est bien aligné, il est possible de sélectionner une colonne à la fois
+`sélection avec la souris + Alt key`. Le gain de temps lors de la modification de tableau peut être important.
+***
+
+
+![](https://www.xm1math.net/texmaker/assets/portfolio/findfolder.png) 
+
+La recherche peut s'effectuer dans les codes et sous-codes, rechercher par mot-clés pour naviguer dans le code permet un gain de temps appréciable
+`control + f` 
+***
+
+![](https://www.xm1math.net/texmaker/assets/portfolio/regular.png) 
+
+Lors d'une recherche, on peut aisément remplacer les termes recherchés par d'autres termes, cela permet de remplacer rapidement une série de termes identiques par d'autres dans un même code
+***
+
+Au rayon des autres petits tuyaux : 
+
+- la commande "Source Viewer" (`Affichage > Source viewer`) permet de comparer son code à un code exemple dans une deuxième fenêtre
+- je recommanderai d'externaliser la vue PDF sur l'application [Adobe Acrobat Reader](https://get.adobe.com/fr/reader/) car elle lit les PDFs avec les fichiers multimédias intégrés, et cela libère de l'espace pour l'interface de programmation
+`Préférences > Commandes > Afficheur PDF > External Viewer`
+- l'onglet `Aide` permet d'accéder facilement à la documentation relative à toutes les instructions présentent dans la distribution TexLive.
+
+
