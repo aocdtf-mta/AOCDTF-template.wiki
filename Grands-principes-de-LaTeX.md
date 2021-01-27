@@ -32,6 +32,8 @@ On remarquera également que ni la police, ni l'espacement des mots, ni la taill
 
 Cet exemple de code une fois sauvegardé dans l'éditeur de code Texmaker produira un fichier au format `.tex`. Il s'agit du _code source_ qui est d'application depuis les années 80, il convient de le conserver une fois de le PDF publié car c'est dans ce fichier que pourront être codées les mises à jour du document.
 
+Pour d'amples informations, consulter le [wiki](https://fr.wikibooks.org/wiki/LaTeX/Premier_exemple).
+
 ## Package
 
 ### Généralités
