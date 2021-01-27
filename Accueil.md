@@ -22,7 +22,7 @@ La publication de documents sous LaTeX est réalisée en tandem par une équipe 
 
 ### Rédacteur
 
-\'A la manière d'Aquis@v, des trames sous Microsoft sont remplies de contenus par des rédacteurs ne maitrisant pas forcément la programmation, qui les enverront aux programmeurs. Ainsi, tout un chacun pourra produire du contenu au sein de l'AOCDTF sans pour autant maitriser le langage LaTeX.
+A la manière d'Aquis@v, des trames sous Microsoft sont remplies de contenus par des rédacteurs ne maitrisant pas forcément la programmation, qui les enverront aux programmeurs. Ainsi, tout un chacun pourra produire du contenu au sein de l'AOCDTF sans pour autant maitriser le langage LaTeX.
 
 ### Programmeur
 
