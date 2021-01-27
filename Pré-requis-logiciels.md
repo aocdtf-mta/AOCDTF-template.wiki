@@ -5,7 +5,19 @@ Pour l'installation de LaTeX et de son environnement de programmation, il convie
 - initiation à LaTeX par [Adrien Bouzigues](http://mirrors.ibiblio.org/CTAN/info/guide-latex-fr/guide-latex-fr.pdf) en français
 - [wiki](https://fr.wikibooks.org/wiki/LaTeX) très bien structuré pour l'élaboration de document sous LaTeX
 - [wiki](https://www.xm1math.net/doculatex/index.html) de l'éditeur de texte Texmaker
-    
-2. Se référer au dépôt [AOCDTF-package](https://github.com/aocdtf-mta/AOCDTF-package) pour l'installation de tous les packages et logiciels permettant d'initialiser sans accroc la compilation du canevas.
 
-3. Cloner ce dépôt à l'aide de l'application GitKraken au préalablement installée, importer le dépôt et créer une nouvelle branche nommée "Branche-votrenom".
+
+2. Cette [documentation](https://vigou3.github.io/formation-latex-ul/) de l'université de Laval peut également servir pour la mise en route des outils suivants avec des vidéos explicatives sur Mac os X et Windows :
+ - LaTeX avec la distribution [TexLive](https://www.tug.org/texlive/)
+ - Editeur [Texmaker](https://www.xm1math.net/texmaker/index_fr.html)
+ - Gestionnaire de dépôt Git [GitKraken](https://www.gitkraken.com)
+ - S'inscrire sur le site d'éditeur de dessin SVG (dessin vectoriel importable dans LaTeX) [Draw](https://www.draw.io)
+ - Programme de gestion des bibliographie [Biber](http://biblatex-biber.sourceforge.net)
+ - Editeur d'image en format vectoriel [Inkscape](https://inkscape.org/fr/)
+ - Extracteur de données issues de graphiques [WebPlotDigitzer](https://automeris.io/WebPlotDigitizer/)
+ - S'inscrire sur le site d'éditeur de dessin Tikz (code de dessin LaTeX) [Mathcha](https://www.mathcha.io/editor)
+
+3. Se référer au dépôt [AOCDTF-package](https://github.com/aocdtf-mta/AOCDTF-package) pour l'installation du package permettant d'initialiser sans accroc la compilation du canevas.
+
+
+4. Cloner ce dépôt à l'aide de l'application GitKraken au préalablement installée, importer le dépôt et créer une nouvelle branche nommée "Branche-votrenom".
