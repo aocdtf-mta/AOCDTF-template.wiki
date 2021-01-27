@@ -1,7 +1,5 @@
 Welcome to the AOCDTF-template wiki!
 
-# Introduction
-
 Ici sont détaillées toutes les démarches pour aboutir à des documents à la présentation _irréprochable_, suivant des règles de typographies établies selon les normes en vigueurs et les règles de rédactions voulues par l'AOCDTF.
 
 Tous les codes-type des éléments constituant les documents rédigés pour l'AOCDTF (canevas, corps de texte, liste, tableaux, schémas, multimédias...) sont regroupés sur cette page.
