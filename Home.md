@@ -1,6 +1,23 @@
 Welcome to the AOCDTF-template wiki!
 
+# Introduction
+
 Ici sont détaillées toutes les démarches pour aboutir à des documents à la présentation _irréprochable_, suivant des règles de typographies établies selon les normes en vigueurs et les règles de rédactions voulues par l'AOCDTF.
+
+Tous les codes-type des éléments constituant les documents rédigés pour l'AOCDTF (canevas, corps de texte, liste, tableaux, schémas, multimédias...) sont regroupés sur cette page.
+
+## TeX, LaTeX, késako ?
+
+TeX est un environnement logiciel s'apparentant à de la programmation destiné à la rédaction de document indépendamment du format de visualisation ou d'impression. Il fut crée en 1977 à destination des publications scientifiques en vue de leur harmonisation.
+Sur cette couche logicielle s'est greffée LaTeX en 1980, une sur-couche contenant des macro-commandes en langage TeX. Il est destiné à faciliter l'usage de TeX en permettant la rédaction de documents dont la mise en page est réalisée automatiquement pour se conformer au mieux aux normes typographiques en vigueur. Le rédacteur n'a dès lors plus qu'à se concentrer sur le contenu de son document.
+
+LaTeX est principalement utilisé dans le cadre scientifique et universitaire pour permettre l'harmonisation des publications. Il sert également pour la rédaction de document nécessitant une mise en page spécifique (livre, manuel, catalogue, lettres normalisées...). Ce langage présente également un moteur de rédaction de formule mathématique qu'on retrouve également en application grand-public intégré dans des logiciel de rédaction WYSIWYG tel que Microsoft Word.
+
+## Usage au sein de l'AOCDTF
+
+LaTeX est l'outil indiqué pour la rédaction collaborative d'un gros volume de documents ayant la même mise en page, ce type de tâche n'est pas réalisable sur des logiciel de rédaction WYSIWYG tel que Microsoft Word.
+Un document rédigé sous LaTeX présente plusieurs _features_ listées (non exhaustivement) dans le [readme](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/README.md) de ce dépôt.
+
 
 
 
