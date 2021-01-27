@@ -37,6 +37,18 @@ Un autre gros chantier à destination des rédacteurs sera la récupération et 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 ## Rédaction de la programmation d'un nouveau cours
 
 1. Utiliser la programmation "document_maitre" seulement pour accueillir les appels de sous-programmation (chapitres, préambules, sous-programmation de mise en page...).
