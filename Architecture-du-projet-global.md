@@ -7,4 +7,9 @@ Cette structure logicielle sera pilotée par une équipe de programmeurs issues 
 
 Pour aboutir à bien à cette mission, il est nécessaire d'articuler le projet sur deux dépôt Github : 
 - [AOCDTF-package](https://github.com/aocdtf-mta/AOCDTF-package) : dépôt qui contient le code la charte graphique voulue par l'AOCDTF et l'appel de toutes les extensions utilisées. Son emplacement spécifique (consulter cette [page](https://fr.wikibooks.org/wiki/LaTeX/Installer_LaTeX), section _Installer des extensions supplémentaires_) permettra aux plus expérimentés de mettre à jour la charte graphique **après consultation** de tous les supports de formations en un minimum d'instructions. Ce dépôt verra probablement ses mises à jours s'espacer dans le temps au fur et à mesure.
+
+Le contenu du code de ce package doit couvrir un maximum de paramètrages communs à tous les documents pour faciliter la mise à jour de tous les documents produits d'un coup. 
+
 - [AOCDTF-template](https://github.com/aocdtf-mta/AOCDTF-template) : dépôt qui contient l'arborescence type de tous le contenu pédagogique **d'une** formation. Celui-ci est décrypté dans ce [chapitre](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Architecture-du-template).
+
+Contrairement au dépôt AOCDTF-package, celui-ci doit contenir le minimum de paramètrages communs à tous les documents car une fois une multitude de cours `copié/collé` depuis ce template, il sera nécessaire de mettre à jour **chaque** support pédagogique rédigé. Il s'agit donc de rationaliser au maximum le contenu de ce dépôt.
