@@ -19,5 +19,9 @@ Pour l'installation de LaTeX et de son environnement de programmation, il convie
 
 3. Se référer au dépôt [AOCDTF-package](https://github.com/aocdtf-mta/AOCDTF-package) pour l'installation du package permettant d'initialiser sans accroc la compilation du canevas.
 
+4. Cloner ce dépôt (et les dépôts des formations sur lesquelles vous travaillez ainsi que le dépôt du [package-AOCDTF](https://github.com/aocdtf-mta/AOCDTF-package) à l'aide de l'application GitKraken au préalablement installée, importer le dépôt et créer une nouvelle branche nommée "Branche-votrenomdefamille".
 
-4. Cloner ce dépôt à l'aide de l'application GitKraken au préalablement installée, importer le dépôt et créer une nouvelle branche nommée "Branche-votrenom".
+Ainsi, chaque programmeur possède une version _locale_ de chaque dépôt sur son ordinateur :
+- dossier `github` pour les formations et le template-AOCDTF
+- à l'emplacement spécifié dans le [`.readme`](https://github.com/aocdtf-mta/AOCDTF-package/blob/main/README.md) du [package-AOCDTF](https://github.com/aocdtf-mta/AOCDTF-package).
+Pour mettre à jour la base de données de Texlive via Texmaker, il ne faut pas oublier de passer par `Outils > Ouvrir un terminal` dans Texmaker et de suivre les instructions sur cette [page](https://fr.wikibooks.org/wiki/LaTeX/Installer_LaTeX), section _Installer des extensions supplémentaires_ .
