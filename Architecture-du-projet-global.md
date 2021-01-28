@@ -1,0 +1,10 @@
+La rédaction de supports pédagogiques nécessite une structure logicielle : 
+- claire pour que toute l'équipe s'y retrouve
+- supervisée par deux ou trois programmeurs à l'écoute dans idées d'amélioration
+- segmentée pour que les mises à jours puissent s'effectue de la manière la plus fluide possible, grâce au versionnage Git.
+
+Cette structure logicielle sera pilotée par une équipe de programmeurs issues normalement principalement du Corps des métiers des Technologies Associées. Cela rentrera dans le cadre de la formation des itinérants, devant connaitre les tenants et aboutissants de la programmation, et cela permettra également à ce Corps de métier de se mettre au service de l'AOCDTF.
+
+Pour aboutir à bien à cette mission, il est nécessaire d'articuler le projet sur deux dépôt Github : 
+- [AOCDTF-package](https://github.com/aocdtf-mta/AOCDTF-package) : dépôt qui contient toutes les instructions nécessaires pour aboutir à la charte graphique voulue par l'AOCDTF. Son emplacement spécifique (consulter cette [page](https://fr.wikibooks.org/wiki/LaTeX/Installer_LaTeX), section _Installer des extensions supplémentaires_) permettra aux plus expérimentés de mettre à jour la charte graphique **après consultation** de tous les supports de formations en un minimum d'instructions. Ce dépôt verra probablement ses mises à jours s'espacer dans le temps au fur et à mesure.
+- [AOCDTF-template](https://github.com/aocdtf-mta/AOCDTF-template) : dépôt qui contient l'arborescence type de tous le contenu pédagogique **d'une** formation. Celui-ci est décrypté dans ce [chapitre]().
