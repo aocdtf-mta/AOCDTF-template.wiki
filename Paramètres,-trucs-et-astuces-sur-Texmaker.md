@@ -37,7 +37,7 @@ L'éditeur permet d'afficher la structure du code pour faciliter la navigation e
 
 ![](https://www.xm1math.net/texmaker/assets/portfolio/master.png) 
 
-L'éditeur facilite un travail en mode "master" avec un code contenant plusieurs "sous-code", permettant d'alléger grandement les différentes programmations (ce mode est détaillé dans le chapitre suivant)
+L'éditeur facilite un travail en mode "master" avec un code contenant plusieurs "sous-code", permettant d'alléger grandement les différentes programmations (ce mode est détaillé dans ce [chapitre](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Architecture-du-template))
 ***
 
 ![](https://www.xm1math.net/texmaker/assets/portfolio/quickbuild.png) 
