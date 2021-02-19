@@ -14,7 +14,7 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 
 \usepackage{AOCDTF} % appel du package AOCDTF avec tous les packages et instructions nécessaires à la charte graphique de l'AOCDTF
 
-\addbibresource{../../bibliographies/exemple.bib} % appel des fichiers `.bib` contenant les clés de classification   
+\addbibresource{../../bibliographies/exemple.bib} % appel des fichiers de code `.bib` contenant les clés de classification bibliographique 
 
 %--------------------------------------
 %données du document
@@ -137,9 +137,9 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 	%bibliographie
 	%--------------------------------------
 
-	\nocite{AuteurAnnee, Organisme:Numeronorme-Annee, Site:abreviation}
+	\nocite{AuteurAnnee, Organisme:Numeronorme-Annee, Site:abreviation} %instruction pour introduire les clés d'appel définissant des références bibliographiques avec leurs métadonnées dument renseigné dans une programme spécifique
 	
-	\printbibliography %ajout des références bibliographiques
+	\printbibliography %ajout des références bibliographiques en fin de document
 		
 \end{document}
 ```
