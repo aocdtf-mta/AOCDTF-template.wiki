@@ -3,7 +3,7 @@
 - [Architecture du projet global](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Architecture-du-projet-global)
 - [Pré-requis logiciel](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Pré-requis-logiciels)
 - [Paramètres, trucs et astuces sur Texmaker](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Paramètres,-trucs-et-astuces-sur-Texmaker)
-## Prise en main du code
+# Prise en main du code
 - [Architecture du template](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Architecture-du-template)
-### Exemple de cours
+## Recueil de programmation
 - [Le fichier master.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Le-fichier-master.tex)
