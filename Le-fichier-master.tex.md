@@ -10,17 +10,17 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 %appel de la classe de document et de ses options
 %-------------------------------------- 
 
-\documentclass[a4paper, 11pt, twoside, fleqn]{memoir} % classe de document (type mémoire ou thèse)
+\documentclass[a4paper, 11pt, twoside, fleqn]{memoir} %classe de document (type mémoire ou thèse)
 
-\usepackage{AOCDTF} % appel du package AOCDTF avec tous les packages et instructions nécessaires à la charte graphique de l'AOCDTF
+\usepackage{AOCDTF} %appel du package AOCDTF avec tous les packages et instructions nécessaires à la charte graphique de l'AOCDTF
 
-\addbibresource{../../bibliographies/exemple.bib} % appel des fichiers de code `.bib` contenant les clés de classification bibliographique 
+\addbibresource{../../bibliographies/exemple.bib} % appel des fichiers de code `.bib` contenant les clés de classification bibliographique
 
 %--------------------------------------
 %données du document
 %--------------------------------------
 
-\formationtrue % si \formationfalse alors l'intitulé de la formation n'apparait pas sur la page de titre
+\formationtrue %si \formationfalse alors l'intitulé de la formation n'apparait pas sur la page de titre
 
 \corpsdemetier{Corps de métier}
 \acronymemetier{choix}
