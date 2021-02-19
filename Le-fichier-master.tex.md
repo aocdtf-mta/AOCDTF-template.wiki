@@ -3,14 +3,14 @@ La rédaction d'un cours s'effectue sur une architecture dite _master/slave_. Po
 
 Ces sous-programmations seront principalement les chapitres, mais aussi des tableaux complexes, des animations... tous les codes trop longs pour être intégrés directement dans le corps de texte. En procédant ainsi, la navigation dans le code est d'autant plus facilitée qu'il ne faut ouvrir que le code `master.tex` pour avoir accès à tous les codes imbriqués dedans dans Texmaker.
 
-Le code de `master.tex` ne contient finalement que les informations spécifiques au cours (matière, cours, formation, auteur...), le type de document (screen ou paper) et les appels des sous-programmations dans lesquelles seront codé le contenu : 
+Le code de `master.tex` ne contient finalement que les informations spécifiques au cours (matière, cours, formation, auteur...), le type de document (screen ou paper) et les appels des sous-programmations dans lesquelles seront codé le contenu. Pour désactiver telle ou telle ligne de code, il faut mettre le code en commentaire à l'aide du symbole `%` : 
 
 ``` bash
 %--------------------------------------
 %appel de la classe de document et de ses options
 %-------------------------------------- 
 
-\documentclass[a4paper, 11pt, twoside, fleqn]{memoir} % classe de document type mémoire ou thèse
+\documentclass[a4paper, 11pt, twoside, fleqn]{memoir} % classe de document (type mémoire ou thèse)
 
 \usepackage{AOCDTF} % appel du package AOCDTF avec tous les packages et instructions nécessaires à la charte graphique de l'AOCDTF
 
@@ -52,7 +52,7 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 %préface, page de couverture, table des matières...
 %--------------------------------------
 
-\frontmatter
+\frontmatter %première partie du document (introduction, table des matière...)
 	
 \Framefalse %défini la booléenne Frame comme faux
 	
@@ -60,11 +60,11 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 	%page de couverture et de titre
 	%--------------------------------------
 
-\pagecouverture
-\pagetitre
-\marqueurchapitre
+\pagecouverture %affiche la page de couverture
+\pagetitre %affiche la page de titre
+\marqueurchapitre %affiche la page de titre
 
-\media{\thetypemedia}{}{
+\media{\thetypemedia}{}{ %macro-commande qui définit une conditionnelle selon le type de média indiqué en début de code
 	\makeatletter
 	\setboolean{@twoside}{false}
 	\makeatother}
@@ -97,7 +97,7 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 %corps de texte, annexes
 %--------------------------------------
 
-\mainmatter
+\mainmatter %corps du document (chapitre, annexe)
 
 \Frametrue %défini la booléenne Frame comme vrai -> marqueurs de chapitre
 
@@ -105,11 +105,7 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 	%inclusion des chapitres
 	%--------------------------------------
 
-\input{chap_premier_chapitre}
-
-\input{chap_deuxieme_chapitre}
-
-\input{chap_troisieme_chapitre}
+\input{chap_premier_chapitre} %instruction pour appeler la première sous-programmation
 
 	%--------------------------------------
 	%style des annexes
@@ -125,13 +121,11 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 
 	\input{ann_premiere_annexe}
 	
-	\input{ann_deuxieme_annexe}
-
 %--------------------------------------
 %conclusion, bibliographie
 %--------------------------------------
 
-\backmatter
+\backmatter %fin du document (conclusion, bibliographie)
 
 	%--------------------------------------
 	%inclusion des chapitres
