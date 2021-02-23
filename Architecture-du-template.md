@@ -1,4 +1,4 @@
-Pour entamer la rédaction de tous les supports pédagogiques _d'une seule_ formation, le template AOCDTF doit être `copier/collé` et renommé : 
+Pour entamer la rédaction de tous les supports pédagogiques _d'une seule_ formation, le template AOCDTF doit être `copier/coller` et renommé : 
 ```bash 
 AOCDTF-corpsdemetier-formation
 ```
