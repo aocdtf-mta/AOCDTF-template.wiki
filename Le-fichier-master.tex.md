@@ -175,7 +175,7 @@ Dans cette partie sont à renseigner les différents données nécessaire à l'i
 
 ### True/false
 
-Comme l'indique le commentaire de l'instruction `\formationtrue`, si celle-ci est laissée en l'état, la formation indiquée dans l'instruction `\formation{Formation}` quelques lignes plus loin apparait sur la page de titre et de couverture. Si on remplace cette instruction par `formationfalse`, l'instruction n'apparait plus dans la page de titre et de couverture.
+Comme l'indique le commentaire de l'instruction `\formationtrue`, si celle-ci est laissée en l'état, la formation indiquée dans l'instruction `\formation{Formation}` quelques lignes plus loin apparait sur la page de titre et de couverture. Si on remplace cette instruction par `\formationfalse`, l'instruction n'apparait plus dans la page de titre et de couverture.
 
 Les instructions type '\xxxtrue' et '\xxxfalse' sont des macro-commandes booléennes supprimant généralement l'intitulé apparaissant dans l'instruction dans le document final et elles apparaitront tout au long du document.
 
