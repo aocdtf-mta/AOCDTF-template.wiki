@@ -22,7 +22,7 @@ Les avantages et inconvénients à utiliser LaTeX pour la rédaction de document
 
 ## Plus d'informations
 
-Pour plus de détail sur TeX, LaTeX, je vous renvoie vers le site de référence [Wikilivre sur LaTeX](https://fr.wikibooks.org/wiki/LaTeX) très bien documenté et référencé.
+Pour plus de détails sur TeX, LaTeX, je vous renvoie vers [wikilivre sur LaTeX](https://fr.wikibooks.org/wiki/LaTeX) très bien documenté et référencé.
 
 # Usage au sein de l'AOCDTF
 
