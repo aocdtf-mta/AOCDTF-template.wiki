@@ -6,5 +6,6 @@
 # Prise en main du template
 - [Architecture du template](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Architecture-du-template)
 ## Cours
-- [Le fichier master.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Le-fichier-master.tex)
+- [Structure du code master.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Le-fichier-master.tex)
+- [Décomposition du code master.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Le-fichier-master.tex)
 # Recueil de programmation
