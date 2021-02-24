@@ -18,9 +18,7 @@ Bonjour, j'édite en \LaTeX{}!
 
 Donnera : 
 
-<p align="center">
-	<img src="fichiers_github/exemple_bonjour.png" width="600" />
-</p>
+![](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/exemple_bonjour.png)
 
 On remarque le préambule contenant : 
 - la classe de document `article`, structurant le fichier pour un document de quelques pages (typiquement une publication scientifique)
