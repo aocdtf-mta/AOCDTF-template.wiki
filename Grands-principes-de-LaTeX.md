@@ -21,9 +21,10 @@ Donnera :
 <p align="center">
 	<img src="fichiers_github/exemple_bonjour.png" width="600" />
 </p>
+
 On remarque le préambule contenant : 
-	- la classe de document `article`, structurant le fichier pour un document de quelques pages (typiquement une publication scientifique)
-	- le package `{babel}` paramétré en `[french]` pour prendre en compte la langue française et ces spécificités typographiques
+- la classe de document `article`, structurant le fichier pour un document de quelques pages (typiquement une publication scientifique)
+- le package `{babel}` paramétré en `[french]` pour prendre en compte la langue française et ces spécificités typographiques
 
 Et ensuite vient l'environnement de rédaction qui commence par `begin{document}`, dans lequel est rédigé *tout* le contenu du document et se termine par `\end{document}`. Tout ce qui sera codé après cette instruction ne sera pas pris en compte lors de la compilation du code.
 
