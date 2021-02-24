@@ -1,4 +1,4 @@
-## Structure globale 
+# Structure globale 
 
 Le langage de programation LaTeX permet de séparer le format de rédaction (`.tex` et `.bib`) du format de diffusion et d'impression (principalement du `.pdf`) d'un document. Il va donc s'agir de rédiger un _code source_ dans une _interface de programmation intégrée_ (abrégée en IDE pour Integrated Development Environment), qui sera ensuite _compilé_ en un format de sortie voulu (principalement en PDF, mais cela peut également être du HTML ou encore du XML) grâce à un _moteur de compilation_.
 
@@ -36,18 +36,19 @@ Au niveau de la nomenclature :
 - bloc : élément sur lequel agit généralement l'instruction, généralement indiqué entre les symboles { } 
 - paramètre : élément de paramétrage agissant sur une instruction, généralement indiqué entre les symbole []
 - environnement : instruction plus conséquente définissant un espace défini du corps de document (image, tableau, définition...), commençant toujours par `begin{}` et terminant toujours pas `\end{}`
+- commentaire : partie d'une ligne de code après le symbole `%` qui n'aura pas d'incidence sur le code
 
-Cet exemple de code une fois sauvegardé dans l'éditeur de code Texmaker produira un fichier au format `.tex`. Il s'agit du _code source_ qui est d'application depuis les années 80, il convient de le conserver une fois de le PDF publié car c'est dans ce fichier que pourront être codées les mises à jour du document.
+Cet exemple de code une fois sauvegardé dans l'éditeur de code Texmaker produira un fichier au format `.tex`. Il s'agit du _code source_ dont le format est d'application depuis les années 80. Il convient de le conserver une fois le PDF publié car c'est dans ce fichier que pourront être codées les mises à jour du document.
 
 Pour des informations exhaustives sur la structure et les instructions, consulter le [wikilivre sur LaTeX](https://fr.wikibooks.org/wiki/LaTeX/Premier_exemple).
 
-## Package
+# Package
 
-### Généralités
+## Généralités
 
 Le _package_ est un ensemble de macro-commandes, appelé également _extension_ permettant d'exécuter des instructions plus complexes (tableaux, conditionnelles, mise en page spécifique, jeux de symboles, insertion de fichiers multimédias...). Ils sont appelés dans le préambule et les packages officiels sont regroupés dans la base de données Comprehensive TeX Archive Network [CTAN](https://www.ctan.org). La distribution TeXlive télécharge toute la base de données de packages de CTAN en local pour ne plus avoir à télécharger si le programmeur en appelle une en particulier.
 
-### Package AOCDTF
+## Package AOCDTF
 
 Pour faciliter la lecture des documents produits pour l'AOCDTF, le package [_AOCDTF-package_](https://github.com/aocdtf-mta/AOCDTF-package) a été rédigé, il contient tous les autres packages nécessaires ainsi que tous les éléments de mise en page, de nouvelles macro-commandes et autres joyeusetés. Tout cela donnera aux publications rédigée avec le package AOCDTF-package une mise en forme personnalisée tout en restant dans le cadre des normes typographiques en vigueur.
 
