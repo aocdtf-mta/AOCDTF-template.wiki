@@ -1,3 +1,5 @@
+Dans ce chapitre sera abordé la structure générale du _template_ concernant le template. Y seront indiquées les étapes pour passer du template à l'initalisation d'une nouvelle formation et de nouveaux cours. Toutefois, nous n'entrerons pas dans les détails des programmations spécifiques et des choix typographiques, qui feront l'objet de chapitres distincts.
+
 # Généralités
 
 Pour entamer la rédaction de tous les supports pédagogiques _d'une seule_ formation, le template AOCDTF doit être `copier/coller` et renommé : 
@@ -18,10 +20,11 @@ Pour conserver une cohérence dans l'organisation des fichiers, il convient de r
 
 - **dans ce type de système documentaire, il faut _impérativement_ bannir les accents et les espaces (remplacés par des _) des noms de documents et fichiers.**
 - un _dossier_ contient un ensemble de fichiers et d'autres dossier, un _fichier_ est un ensemble de données regroupées (code, image, vidéo...)
-- pour nommer le fichier du nouveau chapitre, tableau, figure..., procéder ainsi `objet_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)` avec objets tels que :
+- une _matière_ est la première division pédagogique d'une formation (mathématique, chimie, histoire...), un _cours_ est une subdivision d'une matière (chimie atomique, Renaissance...)
+- pour nommer le fichier du nouveau chapitre, tableau, figure... procéder comme suit avec différents sujets tels que : 
 	- chap_x_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => chapitre
-	- chap_A_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => annexe
-	- sec_xx_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => section
+	- ann_A_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => annexe
+	- sec_xx_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => section (rare)
 	- tab_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => tableau
 	- fig_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => figure
 	- eq_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => équation
