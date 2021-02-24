@@ -2,30 +2,40 @@ Welcome to the AOCDTF-template wiki!
 
 Ici sont détaillées toutes les démarches pour aboutir à des documents à la présentation _irréprochable_, suivant des règles de typographies établies selon les normes en vigueurs et les règles de rédactions voulues par l'AOCDTF.
 
-Ce wiki explicite aussi une vue synthétique du projet et des différents dépôts pour bien en cerner les tenants et aboutissants. 
+Ce _wiki_ (encyclopédie en ligne, vous l'aurez compris) explicite aussi une vue synthétique du projet et des différents dépôts pour bien en cerner les tenants et aboutissants. 
 
-Tous les codes-type des éléments constituant les documents rédigés pour l'AOCDTF (canevas, corps de texte, liste, tableaux, schémas, multimédias...) sont également regroupés sur cette page.
+Tous les codes-type des éléments constituant les documents rédigés pour l'AOCDTF (canevas, corps de texte, liste, tableaux, schémas, multimédias...) sont également regroupés dans ce _wiki_.
 
-## TeX, LaTeX, késako ?
+# TeX, LaTeX, késako ?
 
-TeX est un environnement logiciel s'apparentant à de la programmation destiné à la rédaction de document indépendamment du format de visualisation ou d'impression. Il fut crée en 1977 à destination des publications scientifiques en vue de leur harmonisation.
+## Histoire et usage
 
-Sur cette couche logicielle s'est greffée LaTeX en 1980, une sur-couche contenant des macro-commandes en langage TeX. Elle est destinée à faciliter l'usage de TeX en permettant la rédaction de documents dont la mise en page est réalisée automatiquement pour se conformer au mieux aux normes typographiques en vigueur. Le rédacteur n'a dès lors plus qu'à se concentrer sur le contenu de son document.
+TeX est un environnement logiciel s'apparentant à de la programmation destiné à la rédaction de documents indépendamment du format de visualisation ou d'impression. Il fut crée en 1977 à destination des publications scientifiques en vue de leur harmonisation.
 
-LaTeX est principalement utilisé dans le cadre scientifique et universitaire pour permettre l'harmonisation des publications, son moteur bibliographique étant sans égal. Il sert également pour la rédaction de document nécessitant une mise en page spécifique (livre, manuel, catalogue, lettres normalisées...). Ce langage présente également un moteur de rédaction de formule mathématique qu'on retrouve également en application grand-public intégré dans des logiciel de rédaction WYSIWYG tel que Microsoft Word.
+Sur cette couche logicielle s'est greffée LaTeX en 1980, une sur-couche contenant des _macro-commandes_ en langage TeX. Elle est destinée à faciliter l'usage de TeX en permettant la rédaction de documents dont la mise en page est réalisée automatiquement pour se conformer au mieux aux normes typographiques en vigueur. Le rédacteur n'a dès lors plus qu'à se concentrer sur le contenu de son document.
 
-## Usage au sein de l'AOCDTF
+LaTeX est principalement utilisé dans le cadre scientifique et universitaire pour permettre l'harmonisation des publications, son moteur bibliographique étant sans égal. Il sert également pour la rédaction de document nécessitant une mise en page spécifique (livre, manuel, catalogue, lettres normalisées...). Ce langage présente également un moteur de rédaction de formule mathématique qu'on retrouve également en application grand-public intégré dans des logiciel de rédaction _WYSIWYG_ tel que Microsoft Word.
+
+## Pro/con LaTeX
+
+Les avantages et inconvénients à utiliser LaTeX pour la rédaction de documents sont abordés dans le [readme](https://github.com/aocdtf-mta/AOCDTF-template) de ce dépôt. Ce qu'il faut en retenir est que LaTeX est l'outil en tout point adapté à la constitution d'une base de donnée de cours uniformisé à l'échelle de l'AOCDTF. Le fait que ça soit du code permet également de l'intégrer dans des applications type plateforme de formation en ligne, site internet...
+
+## Plus d'informations
+
+Pour plus de détail sur TeX, LaTeX, je vous renvoie vers le site de référence [Wikilivre sur LaTeX](https://fr.wikibooks.org/wiki/LaTeX) très bien documenté et référencé.
+
+# Usage au sein de l'AOCDTF
 
 LaTeX est l'outil indiqué pour la rédaction collaborative d'un gros volume de documents ayant la même mise en page, ce type de tâche n'est pas réalisable sur des logiciel de rédaction WYSIWYG tel que Microsoft Word.
 Un document rédigé sous LaTeX présente plusieurs _features_ listées (non exhaustivement) dans le [readme](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/README.md) de ce dépôt.
 
 La publication de documents sous LaTeX est réalisée en tandem par une équipe comprenant des programmeurs principalement issus du Corps de Métier des Technologies Associées (MTA), ainsi que des rédacteurs issus du métier pour lequel sera destiné tel ou tel document.
 
-### Rédacteur
+## Rédacteur
 
 A la manière d'Aquis@v, des trames sous Microsoft Word sont remplies de contenus par des rédacteurs ne maitrisant pas forcément la programmation, qui les enverront aux programmeurs. Ainsi, tout un chacun pourra produire du contenu au sein de l'AOCDTF sans pour autant maitriser le langage LaTeX.
 
-### Programmeur
+## Programmeur
 
 Les programmeurs sous LaTeX seront issus des formations type BTS Electrotechnique car ce langage leur y sera enseignés, au même titre qu'on enseigne le langage _Ladder_. Conformément à la visée pédagogique voulue par l'institut des MTA, les étudiants pourront ainsi produire les divers documents demandés lors de ces formations (cours, dossier de fin d'étude...). Mais ils auront également le choix d'intégrer l'équipe de _publipostage_ interne à l'AOCDTF en vue d'alimenter les diverses formations de support pédagogiques qualitatifs.
 Ainsi, la démarche de production est interne à l'AOCDTF et les programmeurs pourront être mis aisément en relation avec les rédacteurs, ce qui peut fluidifier la publication de document.
