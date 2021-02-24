@@ -14,7 +14,7 @@ Par exemple, un ouvrage de référence sur la résistance des matériaux sera r�
 
 Petite astuce : 
 Pour retrouver (ou vérifier) le chemin d'accès d'un fichier `.bib` sous forme d'instruction, il existe deux solutions :
-- soit vous vous aidez du fichier de code `/AOCDTF-template/bibliographies/INDICATEUR_ARBORESCENCE.tex` que est appelé dans le code avec `LaTeX > \includegraphics{file}`. Cela produira une ligne contenant le chemin d'accès pour le fichier `.tex` susmentionné qui sera identique au chemin d'accès vers le fichier `.bib`, qu'il suffira de `copier/coller` dans l'instruction, en remplaçant bien le fichier `INDICATEUR_ARBORESCENCE.tex` par le fichier souhaité en `.bib`.
+- soit vous vous aidez du fichier de code `/AOCDTF-template/bibliographies/INDICATEUR_ARBORESCENCE.tex` que est appelé dans le code avec `LaTeX > \includegraphics{file}`. Cela produira une instruction avec un bloc contenant le chemin d'accès pour le fichier `.tex` susmentionné qui sera identique au chemin d'accès vers le fichier `.bib`, qu'il suffira de `copier/coller` dans l'instruction, en remplaçant bien le fichier `INDICATEUR_ARBORESCENCE.tex` par le fichier souhaité en `.bib`.
 
 - soit vous cliquez sur l'intitulé du code `physique.bib` apparaissant sur l'espace de navigation et cela ouvre effectivement le code choisi. Dans le cas contraire, cette action n'aboutit à rien (et cela prévaut pour toutes les programmations et sous-programmations présentes dans cet espace de navigation
 
@@ -45,4 +45,10 @@ Il s'agira d'indiquer dans les instructions correspondantes `\siglemetier{}` et 
 
 ## Auteur(s) du document
 
-L'instruction `\nombreauteur{}` permet de renseigner le nombre d'auteurs sur le document rédigé (auteur/co-auteur/correcteur). Il s'agit ensuite d'indiquer le nom et prénom des auteurs dans les crochets indiqués, ainsi que le sigle de son métier si il est affilié à un corps de métier. S'il n'en est affilié à aucun de référencé dans le tableau ci-dessus, contacter l'équipe pour y rajouter un blason ou indiquer `\siglemetierauteura/b/c/d{nul}`
+L'instruction `\nombreauteur{}` permet de renseigner le nombre d'auteurs sur le document rédigé (auteur/co-auteur/correcteur) allant de 0 à 4. Il s'agit ensuite d'indiquer le nom et prénom des auteurs dans les blocs indiqués, ainsi que le sigle de son métier si il est affilié à un corps de métier. S'il n'en est affilié à aucun de référencé dans le tableau ci-dessus, contacter l'équipe pour y rajouter un blason ou, y indiquer le bloc `{nul}` à la place de `{choix}`
+
+## Type de média et découpage chapitre
+
+L'instruction `\typemedia{}` permet de déterminer si le document compilé est destiné à un usage multimédia, bloc `{screen}`, ou à des fins d'impression, bloc `{paper}`. Cette instruction réorganise le document au niveau de la disposition des page. Aussi, durant la rédaction pourront être insérés des éléments graphiques ou multimédias avec des versions statique/animé et image/vidéo selon la déclinaison du document déterminé par cette instruction.
+
+L'instruction `\decoupagechapitre{}` a une incidence sur les marqueurs de chapitre apparaissant sur les côtés des chapitres du corps de document. Cette commande donne l'espace en centimètres entre les différents marqueurs de chapitre, à réajuster selon le nombre de chapitre.
