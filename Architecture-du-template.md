@@ -10,7 +10,7 @@ Ce dossier présente une arborescence s'articulant autour de trois documents :
 - `matiere/cours` et `matiere/cours_diaporama` : ces deux dossiers contiennent deux codes de départ **et ça sera dans ceux-ci que seront ajoutés tous les fichiers liés à la rédaction d'une matière _(pas de sous-dossier)_** : 
 	- `master.tex` : code maitre contenant toutes les sous-programmations
 	- `MWE.tex` : MinimalWorkEnvironnement destiné à la rédaction de sous-programmation sur Texmaker via la commande `Fichier > Nouveau en copiant à partir d'un document existant` 
-- `fichiers_github` : ce dossier regroupe tous les éléments graphiques utilisés pour le `.readme`de ce dépôt sur Github, il ne servira pas pour la suite.
+- `fichiers_github` : ce dossier regroupe tous les éléments graphiques utilisés pour le `.readme` et le wiki de ce dépôt sur Github, il ne servira pas pour la suite.
 
 # Nomenclature
 
