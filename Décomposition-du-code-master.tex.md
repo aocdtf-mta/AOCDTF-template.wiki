@@ -1,20 +1,22 @@
 Pour plus de clarté, le code est subdivisé en plusieurs parties, elles-même composées de plusieurs sous-parties.
  
 # Appel de la classe de document et de ses options 
+
 Partie du préambule dans laquelle seront paramètrés : 
-	- classe du document : en l'occurence la classe (`memoir`)[http://www.ctan.org/tex-archive/macros/latex/contrib/memoir/memman.pdf], sélectionnée car il s'agit de la classe la plus adaptée au format de document en terme de divisions, de disposition, d'agencement ou encore du paramètrage de la mise en page (nous n'allions par utiliser la classe `letter` pour rédiger un document de 80 pages).
-	- package : il ne subsiste dans ce document que le package `ACODTF` qui contiendra toutes les autres packages utilisés lors de la rédaction des documents. La bonne pratique voudrait que l'on appelle que les packages utilisés pour alléger la compilation du code mais cela impliquerai une liste de package longue comme le bras pour la rédaction de documents "complexes". Je vous invite à aller consulter le fichier [AOCDTF.STY](https://github.com/aocdtf-mta/AOCDTF-package/blob/main/AOCDTF.sty) pour y constater la liste de packages invoqués pour faire face au plus grand nombre de cas de figure.
-	- bibliographie : sont appelés dans cette partie les différents fichiers `.bib` classés par _matière_ (physique, gestion...) enseignée dans la formation. Ces fichiers de code sont appelés dans le document sitôt que le cours fait appel à une référence enregistrée contenu dans le fichier se référant à la matière. 
+- classe du document : en l'occurence la classe (`memoir`)[http://www.ctan.org/tex-archive/macros/latex/contrib/memoir/memman.pdf], sélectionnée car il s'agit de la classe la plus adaptée au format de document en terme de divisions, de disposition, d'agencement ou encore du paramètrage de la mise en page (nous n'allions par utiliser la classe `letter` pour rédiger un document de 80 pages).
+- package : il ne subsiste dans ce document que le package `ACODTF` qui contiendra toutes les autres packages utilisés lors de la rédaction des documents. La bonne pratique voudrait que l'on appelle que les packages utilisés pour alléger la compilation du code mais cela impliquerai une liste de package longue comme le bras pour la rédaction de documents "complexes". Je vous invite à aller consulter le fichier [AOCDTF.STY](https://github.com/aocdtf-mta/AOCDTF-package/blob/main/AOCDTF.sty) pour y constater la liste de packages invoqués pour faire face au plus grand nombre de cas de figure.
+- bibliographie : sont appelés dans cette partie les différents fichiers `.bib` classés par _matière_ (physique, gestion...) enseignée dans la formation. Ces fichiers de code sont appelés dans le document sitôt que le cours fait appel à une référence enregistrée contenu dans le fichier se référant à la matière. 
 Par exemple, un ouvrage de référence sur la résistance des matériaux sera référencé dans le fichier de code `physique.bib` et sera appelé dans le fichier `master.tex` du *cours* de résistance des matériaux - de la *matière* de physique via l'instruction : 
 
 ``` bash
 \addbibresource{../../bibliographies/physique.bib}
 ```
+
 Petite astuce : 
 Pour retrouver (ou vérifier) le chemin d'accès d'un fichier `.bib` sous forme d'instruction, il existe deux solutions :
-	- soit vous vous aidez du fichier de code `/AOCDTF-template/bibliographies/INDICATEUR_ARBORESCENCE.tex` que est appelé dans le code avec `LaTeX > \includegraphics{file}`. Cela produira une ligne contenant le chemin d'accès pour le fichier `.tex` susmentionné qui sera identique au chemin d'accès vers le fichier `.bib`, qu'il suffira de `copier/coller` dans l'instruction, en remplaçant bien le fichier `INDICATEUR_ARBORESCENCE.tex` par le fichier souhaité en `.bib`.
+- soit vous vous aidez du fichier de code `/AOCDTF-template/bibliographies/INDICATEUR_ARBORESCENCE.tex` que est appelé dans le code avec `LaTeX > \includegraphics{file}`. Cela produira une ligne contenant le chemin d'accès pour le fichier `.tex` susmentionné qui sera identique au chemin d'accès vers le fichier `.bib`, qu'il suffira de `copier/coller` dans l'instruction, en remplaçant bien le fichier `INDICATEUR_ARBORESCENCE.tex` par le fichier souhaité en `.bib`.
 
-	- soit vous cliquez sur l'intitulé du code `physique.bib` apparaissant sur l'espace de navigation et cela ouvre effectivement le code choisi. Dans le cas contraire, cette action n'aboutit à rien (et cela prévaut pour toutes les programmations et sous-programmations présentes dans cet espace de navigation
+- soit vous cliquez sur l'intitulé du code `physique.bib` apparaissant sur l'espace de navigation et cela ouvre effectivement le code choisi. Dans le cas contraire, cette action n'aboutit à rien (et cela prévaut pour toutes les programmations et sous-programmations présentes dans cet espace de navigation
 
 ![](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/texmaker_structure.png)
 
