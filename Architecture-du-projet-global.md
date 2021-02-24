@@ -10,6 +10,6 @@ Pour aboutir à bien à cette mission, il est nécessaire d'articuler le projet 
 
 Le contenu du code de ce package doit couvrir un maximum de paramètres communs à tous les documents pour faciliter la mise à jour de tous les documents rédigés en un seul jeu d'instruction. 
 
-- [AOCDTF-template](https://github.com/aocdtf-mta/AOCDTF-template) : dépôt qui contient l'arborescence type de tout le contenu pédagogique **d'une** formation. Celui-ci est décrypté dans ce [chapitre](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Architecture-du-template).
+- [AOCDTF-template](https://github.com/aocdtf-mta/AOCDTF-template) : dépôt qui contient l'arborescence type de tout le contenu pédagogique **d'une** formation ainsi que le recueil d'un _maximum_ de code spécifique (schémas, tableaux, nouvelles macro-commandes..). Celui-ci est décrypté dans ce [chapitre](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Architecture-du-template).
 
 Contrairement au dépôt AOCDTF-package, le template doit contenir le minimum de paramètres communs à tous les documents car une fois une multitude de cours seront `copié/collé` depuis ce template, il sera nécessaire de mettre à jour **chaque** support pédagogique rédigé. Il s'agit donc de rationaliser au maximum le contenu de ce dépôt.
