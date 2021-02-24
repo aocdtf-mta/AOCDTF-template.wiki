@@ -41,7 +41,7 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 
 \typemedia{paper} %choix screen ou paper pour les vidéos et schémas animés
 
-\decoupagechapitre{5} %espacement des marqueurs entre les différents chapitres (à régler en fin de rédaction) (5cm vaut un espacement équivalement à la hauteur du marqueur, une page ne peut en contenir que 5 avec cet espacement-la mais il est le plus équilibré)
+\decoupagechapitre{5} %espacement des marqueurs entre les différents chapitres (à régler en fin de rédaction) (5cm vaut un espacement équivalent à la hauteur du marqueur, une page ne peut en contenir que 5 avec cet espacement-la mais il est le plus équilibré)
 
 %--------------------------------------
 %corps du document
