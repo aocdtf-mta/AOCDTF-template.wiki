@@ -26,20 +26,20 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 \formationtrue %si \formationfalse alors l'intitulé de la formation n'apparait pas sur la page de titre
 
 \corpsdemetier{Corps de métier}
-\acronymemetier{choix}
+\siglemetier{choix}
 
 \formation{Formation}
 \matiere{Matière}
 \cours{Cours}
 
 \auteura{Prénom}{Nom}
-\acronymemetierauteura{choix} 
+\siglemetierauteura{choix} 
 \auteurb{Prénom}{Nom}
-\acronymemetierauteurb{choix}
+\siglemetierauteurb{choix}
 \auteurc{Prénom}{Nom}
-\acronymemetierauteurc{choix}
+\siglemetierauteurc{choix}
 \auteurd{Prénom}{Nom}
-\acronymemetierauteurd{choix}
+\siglemetierauteurd{choix}
 
 \typemedia{paper} %choix screen ou paper pour les vidéos et schémas animés
 
@@ -184,7 +184,6 @@ Les instructions type '\xxxtrue' et '\xxxfalse' sont des macro-commandes boolée
 Chaque corps de métier aura transmis son blason "transparent", ainsi que son sigle, listés comme suit : 
 | Corps de métier  				| Sigle 		| Blason 	|
 | ------------- 				| ------------- 	| ------------- |
-| Technologies Associées  			| MTA  			| ![](https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_MTA.png)  |
-| Serruriers Métalliers Du Devoir 		| SMDD  		| https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_SMDD.png  |
-
+| Technologies Associées  			| MTA  			| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_MTA.png" alt="Your image title" width="100" rotate="90"/>	|
+| Serruriers Métalliers Du Devoir 		| SMDD  		| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_SMDD.png" alt="Your image title" width="100"/>	|
  
