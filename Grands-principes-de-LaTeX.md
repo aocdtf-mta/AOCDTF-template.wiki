@@ -8,8 +8,11 @@ Basiquement, pour produire un document, le code va s'articuler autour de deux pa
 
 Le code très basique suivant : 
 ``` bash
-\documentclass{article} %préambule
-\usepackage[french]{babel}
+%--------------------------------------
+%préambule
+%-------------------------------------- 
+\documentclass{article} %classe de document
+\usepackage[french]{babel} %package pour la rédaction en français
 
 \begin{document} %environnement de rédaction
 Bonjour, j'édite en \LaTeX{}!
