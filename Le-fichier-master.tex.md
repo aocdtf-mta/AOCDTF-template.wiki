@@ -27,6 +27,7 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 
 \corpsdemetier{Corps de métier}
 \siglemetier{choix}
+\nombreauteur{4} %y renseigner le nombre d'auteur de 0 à 5
 
 \formation{Formation}
 \matiere{Matière}
@@ -181,9 +182,17 @@ Les instructions type '\xxxtrue' et '\xxxfalse' sont des macro-commandes boolée
 
 ### Corps de métier
 
-Chaque corps de métier aura transmis son blason "transparent", ainsi que son sigle, listés comme suit : 
+Chaque corps de métier aura transmis son blason "transparent", ainsi que son sigle, listés comme suit (à mettre à jour) : 
+
 | Corps de métier  				| Sigle 		| Blason 	|
 | ------------- 				| ------------- 	| ------------- |
-| Technologies Associées  			| MTA  			| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_MTA.png" alt="Your image title" width="100" rotate="90"/>	|
-| Serruriers Métalliers Du Devoir 		| SMDD  		| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_SMDD.png" alt="Your image title" width="100"/>	|
- 
+| Technologies Associées  			| MTA  			| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_MTA.png" width="75"/>	|
+| Serruriers Métalliers Du Devoir 		| SMDD  		| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_SMDD.png" width="75"/>	|
+| aucun 					|  nul			| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_nul.png" width="75"/>	|
+| à choisir 					|  choix		| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_choix.png" width="75"/>	|
+
+Il s'agira d'indiquer dans les instructions correspondantes `\siglemetier{}` et `\siglemetierauteura/b/c/d{}` le sigle du corps de métier choisi dans le tableau ci-dessus. Cela appellera l'affichage du blason du corps de métier correspondant.
+
+### Auteur(s) du document
+
+L'instruction `\nombreauteur{}` permet de renseigner le nombre d'auteurs sur le document rédigé (auteur/co-auteur/correcteur). Il s'agit ensuite d'indiquer le nom et prénom des auteurs dans les crochets indiqués, ainsi que le sigle de son métier si il est affilié à un corps de métier. S'il n'en est affilié à aucun de référencé dans le tableau ci-dessus, contacter l'équipe pour y rajouter un blason ou indiquer `\siglemetierauteura/b/c/d{nul}`
