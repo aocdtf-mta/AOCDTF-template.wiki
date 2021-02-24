@@ -155,11 +155,10 @@ Par exemple, un ouvrage de référence sur la résistance des matériaux sera r�
 ``` bash
 \addbibresource{../../bibliographies/physique.bib}
 ```
+
 Pour retrouver (ou vérifier) le chemin d'accès au fichier sous forme d'instruction, il existe deux solutions :
 - soit vous vous aidez du fichier de code `/AOCDTF-template/bibliographies/INDICATEUR_ARBORESCENCE.tex` que est appelé dans le code avec `LaTeX > \includegraphics{file}`. Cela produira une ligne contenant le chemin d'accès pour le fichier `.tex` susmentionné qui sera identique au chemin d'accès vers le fichier `.bib`, qu'il suffira de `copier/coller` dans l'instruction, en remplaçant bien le fichier `INDICATEUR_ARBORESCENCE.tex` par le fichier souhaité en `.bib`.
-``` bash
-\addbibresource{../../bibliographies/physique.bib}
-```.
+
 - soit vous cliquez sur l'intitulé du code `physique.bib` apparaissant sur l'espace de navigation et cela ouvre effectivement le code choisi. Dans le cas contraire, cette action n'aboutit à rien (et cela prévaut pour toutes les programmations et sous-programmations présentes dans cet espace de navigation
 ![](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/texmaker_structure.png)
 
