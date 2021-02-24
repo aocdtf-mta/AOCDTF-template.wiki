@@ -1,6 +1,6 @@
 La rédaction de supports pédagogiques nécessite une structure logicielle : 
 - claire pour que toute l'équipe s'y retrouve
-- supervisée par deux ou trois programmeurs à l'écoute dans idées d'amélioration
+- supervisée par deux ou trois programmeurs à l'écoute dans une approche d'amélioration continue
 - segmentée pour que les mises à jours puissent s'effectuer de la manière la plus fluide possible, grâce au versionnage Git.
 
 Cette structure logicielle sera pilotée par une équipe de programmeurs issues normalement principalement du Corps des métiers des Technologies Associées. Cela rentrera dans le cadre de la formation des itinérants, qui doivent aborder les tenants et aboutissants de la programmation, et cela permettra également à ce Corps de métier de se mettre au service de l'AOCDTF.
