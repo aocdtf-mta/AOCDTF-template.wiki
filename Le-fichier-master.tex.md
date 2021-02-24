@@ -144,3 +144,14 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 		
 \end{document}
 ```
+
+Pour plus de clarté, le code est subdivisé en plusieurs parties, elles-même composées de plusieurs sous-parties : 
+- appel de la classe de document et de ses options : partie du préambule dans laquelle seront paramètrés : 
+	- classe du document : en l'occurence la classe `memoir` sélectionnée car il s'agit de la classe la plus adaptée au format de document en terme de divisions, de disposition, d'agencement ou encore du paramètrage de la mise en page du document (nous n'allions par utiliser la classe `letter` pour rédiger un document de 80 pages).
+	- package : il ne subsiste dans ce document que le package `ACODTF` (et `ACODTF-diaporama` pour les diaporamas abordés dans le chapitre XY) qui contiendra toutes les autres packages utilisés lors de la rédaction des documents. La bonne pratique voudrait que l'on appelle que les packages utilisés pour alléger la compilation du code mais cela impliquerai une liste de package longue comme le bras pour la rédaction de documents "complexes". Je vous invite à aller consulter le fichier [AOCDTF.STY](https://github.com/aocdtf-mta/AOCDTF-package/blob/main/AOCDTF.sty) pour y constater la liste de packages invoqués pour faire face au plus grand nombre de cas de figure.
+	- bibliographie : sont appelés dans cette partie les différents fichiers `.bib` classés par _matière_ (physique, gestion...) enseignée dans la formation. Ces fichiers de code sont appelés dans le document sitôt que le cours fait appel à une référence enregistrée contenu dans le fichier se référant à la matière. 
+Par exemple, un ouvrage de référence sur la résistance des matériaux sera référencé dans le fichier de code `physique.bib` et sera appelé dans le fichier `master.tex` du *cours* de résistance des matériaux - de la *matière* de physique via l'instruction : 
+
+``` bash
+\addbibresource{../../bibliographies/physique.bib}
+```
