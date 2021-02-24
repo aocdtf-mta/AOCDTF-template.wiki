@@ -3,68 +3,92 @@ Une fois l'environnement LaTeX bien pris en main suite à l'installation de TeXl
 Pour utiliser de manière efficace et gagner du temps avec l'éditeur de texte [Texmaker](https://www.xm1math.net/texmaker/index_fr.html),
 quelques petites subtilités sont à connaître : 
 
-![](https://www.xm1math.net/texmaker/assets/portfolio/unicode.png) 
+<p align="center">
+	<img src="fichiers_github/texmaker_langue.png" width="600" />
+</p>
 
 L'éditeur de code peut encoder les caractères d'une large variété de langues
 ***
 
-![](https://www.xm1math.net/texmaker/assets/portfolio/spell.png) 
+<p align="center">
+	<img src="fichiers_github/texmaker_dictionnaire.png" width="600" />
+</p>
 
 L'éditeur de code possède un dictionnaire de correction automatique, il convient de paramétrer celui-ci en français dans
 `Préférences > Editeur > dictionnaire`
 ***
 
-![](https://www.xm1math.net/texmaker/assets/portfolio/folding.png) 
+<p align="center">
+	<img src="fichiers_github/texmaker_masquage.png" width="600" />
+</p>
+ 
 
 Il est possible de masquer une partie du code pour faciliter la navigation dans celui-ci
 ***
 
-![](https://www.xm1math.net/texmaker/assets/portfolio/completion.png) 
+<p align="center">
+	<img src="fichiers_github/texmaker_auto-completion.png" width="600" />
+</p>
 
 L'éditeur de code auto-complète les instructions génériques et il est possible de personnaliser celles-ci avec les commandes nouvellement crées
 `Utilisateur > Personnaliser completion`
 ***
 
-![](https://www.xm1math.net/texmaker/assets/portfolio/math.png) 
+<p align="center">
+	<img src="fichiers_github/texmaker_bibliotheque.png" width="600" />
+</p>
 
 Une bibliothèque de symboles mathématiques est intégrée à l'éditeur, ainsi que des commandes rapides pour la mise en forme du texte
 ***
 
-![](https://www.xm1math.net/texmaker/assets/portfolio/structure.png) 
+<p align="center">
+	<img src="fichiers_github/texmaker_structure.png" width="600" />
+</p>
 
 L'éditeur permet d'afficher la structure du code pour faciliter la navigation entre plusieurs codes
 ***
 
-![](https://www.xm1math.net/texmaker/assets/portfolio/master.png) 
+<p align="center">
+	<img src="fichiers_github/texmaker_master.png" width="600" />
+</p>
 
 L'éditeur facilite un travail en mode "master" avec un code contenant plusieurs "sous-code", permettant d'alléger grandement les différentes programmations (ce mode est détaillé dans ce [chapitre](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Architecture-du-template))
 ***
 
-![](https://www.xm1math.net/texmaker/assets/portfolio/quickbuild.png) 
+<p align="center">
+	<img src="fichiers_github/texmaker_configuration.png" width="600" />
+</p>
 
 Il faut paramétrer dans les préférences une compilation multiple afin de produire un PDF contenant une bibliographie mise à jour
 `Préférences > Compil rapide > PDFLaTeX + Bib(la)TeX + PDFLaTeX (x2) + Voir Pdf`
 ***
 
-![](https://www.xm1math.net/texmaker/assets/portfolio/log.png) 
+<p align="center">
+	<img src="fichiers_github/texmaker_log.png" width="600" />
+</p>
 
 Le _log_ d'erreur est dans la plupart des cas bien détaillé sur l'origine de l'erreur, cela peut éviter de s'arracher les cheveux sur une erreur introuvable
 ***
 
-![](https://www.xm1math.net/texmaker/assets/portfolio/block.png) 
+<p align="center">
+	<img src="fichiers_github/texmaker_tableau.png" width="600" />
+</p>
 
 Lors du codage d'un tableau (détaillé au chapitre XY), si celui est bien aligné, il est possible de sélectionner une colonne à la fois
 `sélection avec la souris + Alt key`. Le gain de temps lors de la modification de tableau peut être important.
 ***
 
-
-![](https://www.xm1math.net/texmaker/assets/portfolio/findfolder.png) 
+<p align="center">
+	<img src="fichiers_github/texmaker_recherche.png" width="600" />
+</p>
 
 La recherche peut s'effectuer dans les codes et sous-codes, rechercher par mot-clés pour naviguer dans le code permet un gain de temps appréciable
 `control + f` 
 ***
 
-![](https://www.xm1math.net/texmaker/assets/portfolio/regular.png) 
+<p align="center">
+	<img src="fichiers_github/texmaker_remplacement.png" width="600" />
+</p>
 
 Lors d'une recherche, on peut aisément remplacer les termes recherchés par d'autres termes, cela permet de remplacer rapidement une série de termes identiques par d'autres dans un même code
 ***
