@@ -1,10 +1,10 @@
 ## Structure globale 
 
-Le langage de programation LaTeX permet de séparer le format de rédaction (`.tex` et `.bib`) du format de diffusion et d'impression (principalement du `.pdf`) d'un document. 
+Le langage de programation LaTeX permet de séparer le format de rédaction (`.tex` et `.bib`) du format de diffusion et d'impression (principalement du `.pdf`) d'un document. Il va donc s'agir de rédiger un _code source_ dans une _interface de programmation intégrée_ (abrégée en IDE pour Integrated Development Environment), qui sera ensuite _compilé_ en un format de sortie voulu (principalement en PDF, mais cela peut également être du HTML ou encore du XML) grâce à un _moteur de compilation_.
 
 Basiquement, pour produire un document, le code va s'articuler autour de deux parties :
-- un préambule contenant les instructions de mise en page globale du document (classe de document, langue, en-tête, macro-commandes, packages...)
-- un environnement de rédaction du document contenant le contenu de texte mis en page selon des instructions l'encadrant.
+- un **préambule** contenant les instructions de mise en page globale du document (classe de document, langue, en-tête, macro-commandes, packages...)
+- un **environnement** de rédaction du document contenant le contenu de texte mis en page selon des instructions l'encadrant.
 
 Le code très basique suivant : 
 ``` bash
