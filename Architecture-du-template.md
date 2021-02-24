@@ -33,6 +33,6 @@ Pour entamer la rédaction de tous les supports pédagogiques _d'une seule_ form
 ```bash 
 AOCDTF-corpsdemetier-formation
 ```
-Les nouveaux cours sont initialisés en faisant `copier/coller` les dossier `matiere/cours` et `matiere/cours_diaporama` du dossier `AOCDTF-corpsdemetier-formation` nouvellement crée dans une nouvelle matière et renommé selon l'intitulé du cours *(sans majuscule, ni accent ni espace)*.
+Les nouveaux cours sont initialisés en faisant `copier/coller` les dossier `matiere/cours` et `matiere/cours_diaporama` du dossier `AOCDTF-corpsdemetier-formation` nouvellement crée dans une nouvelle matière et renommé selon l'intitulé du cours *(sans majuscule, ni accent, ni espace)*.
 Pour plus de clarté, il conviendra de supprimer les chapitres des programmations spécifiques que l'on retrouvera dans le fichier type `cours` conservé.
 
