@@ -18,8 +18,9 @@ Bonjour, j'édite en \LaTeX{}!
 
 Donnera : 
 
-![](https://upload.wikimedia.org/wikipedia/commons/1/10/Latex_premier_exemple.png)
-
+<p align="center">
+	<img src="fichiers_github/exemple_bonjour.png" width="600" />
+</p>
 On remarque le préambule contenant : 
 - la classe de document `article`, structurant le fichier pour un document de quelques pages (typiquement une publication scientifique)
 - le package `{babel}` paramétré en `[french]` pour prendre en compte la langue française et ces spécificités typographiques
