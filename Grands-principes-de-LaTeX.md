@@ -29,9 +29,12 @@ On remarque le préambule contenant :
 
 Et ensuite vient l'environnement de rédaction qui commence par `begin{document}`, dans lequel est rédigé *tout* le contenu du document et se termine par `\end{document}`. Tout ce qui sera codé après cette instruction ne sera pas pris en compte lors de la compilation du code.
 
-L'instruction `%` permet d'écrire des commentaires sur une ligne.
-
 On remarquera également que ni la police, ni l'espacement des mots, ni la taille... n'ont été paramétrés. Dans des documents plus volumineux, c'est tout l'agencement du texte qui sera déterminé par les instructions en TeX, le programmeur ne doit plus avoir d'incidence ce cette partie-là de la rédaction.
+
+Au niveau de la nomenclature : 
+- instruction : appelé aussi _balise_, indiquée toujours après le symbole `\` et généralement clôturée par les symboles {} (contenant un bloc ou nom)
+- bloc : élément sur lequel agit généralement l'instruction, généralement indiqué entre les symboles { } 
+- paramètre : élément de paramétrage agissant sur une instruction, généralement indiqué entre les symbole []
 
 Cet exemple de code une fois sauvegardé dans l'éditeur de code Texmaker produira un fichier au format `.tex`. Il s'agit du _code source_ qui est d'application depuis les années 80, il convient de le conserver une fois de le PDF publié car c'est dans ce fichier que pourront être codées les mises à jour du document.
 
