@@ -5,7 +5,7 @@ Pour entamer la rédaction de tous les supports pédagogiques _d'une seule_ form
 AOCDTF-corpsdemetier-formation
 ```
 Ce dossier présente une arborescence s'articulant autour de trois documents :
-- `bibliographies` : ce dossier regroupe les bibliographies thématiques (mathématique, physiques...) des sources et références utilisées pour l'élaboration des supports pédagogiques. Ces bibliographies thématiques sont des fichiers de code LaTeX un peu particulières sous format `.bib` qui contiendront les _métadonnées_ de chaque référence utilisée pour la construction des cours. Plus de détails concernant l'usage de la bibliographie au chapitre XY
+- `bibliographies` : ce dossier regroupe les bibliographies attitrées à des _matières_ (mathématique, physiques...) contenant les sources et références utilisées pour l'élaboration des supports pédagogiques. Ces bibliographies par matière sont des fichiers de code LaTeX un peu particulièrs sous format `.bib` qui contiendront les _métadonnées_ de chaque référence utilisée pour la construction de tel ou tel cours. Plus de détails concernant l'usage de la bibliographie au chapitre XY
 - `matiere` : ce dossier regroupe l'exemple d'arborescence type d'une matière (par exemple physique-chimie), qui va contenir les dossiers `matiere/cours` et `matiere/cours_diaporama` (par exemple résistance des matériaux). 
 - `matiere/cours` et `matiere/cours_diaporama` : ces deux dossiers contiennent deux codes de départ **et ça sera dans ceux-ci que seront ajoutés tous les fichiers liés à la rédaction d'une matière _(pas de sous-dossier)_** : 
 	- `master.tex` : code maitre contenant toutes les sous-programmations
