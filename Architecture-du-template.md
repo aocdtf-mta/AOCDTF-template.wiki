@@ -29,7 +29,7 @@ Pour conserver une cohérence dans l'organisation des fichiers, il convient de r
  
 # Initialisation d'une nouvelle formation
 
-Pour entamer la rédaction de tous les supports pédagogiques _d'une seule_ formation, le template AOCDTF doit être `copier/coller` et renommé : 
+Pour entamer la rédaction de tous les supports pédagogiques _d'une seule_ formation, le template AOCDTF doit être `copier/coller` dans le même dossier que AOCDTF-template (supposément nommé Github) et renommé : 
 ```bash 
 AOCDTF-corpsdemetier-formation
 ```
