@@ -35,6 +35,7 @@ Au niveau de la nomenclature :
 - instruction : appelé aussi _balise_, indiquée toujours après le symbole `\` et généralement clôturée par les symboles {} (contenant un bloc ou nom)
 - bloc : élément sur lequel agit généralement l'instruction, généralement indiqué entre les symboles { } 
 - paramètre : élément de paramétrage agissant sur une instruction, généralement indiqué entre les symbole []
+- environnement : instruction plus conséquente définissant un espace défini du corps de document (image, tableau, définition...), commençant toujours par `begin{}` et terminant toujours pas `\end{}`
 
 Cet exemple de code une fois sauvegardé dans l'éditeur de code Texmaker produira un fichier au format `.tex`. Il s'agit du _code source_ qui est d'application depuis les années 80, il convient de le conserver une fois de le PDF publié car c'est dans ce fichier que pourront être codées les mises à jour du document.
 
