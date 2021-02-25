@@ -5,7 +5,10 @@
 - [Paramètres, trucs et astuces sur Texmaker](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Paramètres,-trucs-et-astuces-sur-Texmaker)
 # Prise en main du template
 - [Architecture du template](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Architecture-du-template)
+## Cours
 - [Structure du code master.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Structure-du-code-master.tex)
 - [Décomposition du code master.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Décomposition-du-code-master.tex)
 - [Structure et usage du code MWE.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Structure-et-usage-du-code-MWE.tex)
+## Diaporama de cours
+- [Structure du code master.tex]()
 # Recueil de programmation
