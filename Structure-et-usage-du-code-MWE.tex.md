@@ -36,7 +36,7 @@ Ce petit code permet d'aérer la structure d'un document ainsi que de faciliter 
 
 Une fois cette sous-programmation codée et vérifiée, comme indiqué dans la première ligne de commentaire, il faut utiliser l'environnement `comment` pour mettre en commentaire les blocs du code pouvant causer un conflit lors de l'injection de ce code dans une programmation parente : 
 - avant '\documentclass{}' jusqu'à après `begin{document}`
-- mettre en commentaire `\end{document}
+- mettre en commentaire `\end{document}`
 
 Suite à cette manipulation du code, on injecte ce bloc de code vierge de tout préambule dans sa programmation parente à l'aide de deux instructions similaire  : 
 - `\include{file}` : instruction facilement exécutée depuis Texmaker `LaTeX > \include{file}`, qui permettra de retrouver le fichier de code dans un navigateur de fichier. L'instruction `\include{file}` est à utiliser lors de l'inclusion de chapitres en tant que sous-programmations en produisant un saut de page dans la programmation parente à l'endroit du document ou l'instruction est appelée.
