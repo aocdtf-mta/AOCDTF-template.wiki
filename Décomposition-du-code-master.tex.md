@@ -51,6 +51,8 @@ L'instruction `\typemedia{}` permet de déterminer si le document compilé est d
 
 L'instruction `\decoupagechapitre{}` a une incidence sur les marqueurs de chapitre apparaissant sur les côtés des chapitres du corps de document. Cette commande donne l'espace en centimètres entre les différents marqueurs de chapitre, à réajuster selon le nombre de chapitre.
 
+<img src="https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/master_exemple_marqueur.png" width="600"/>
+
 # Corps du document
 
 Le corps du document débute systématiquement par l'instruction `\begin{document}` et se clôture systématiquement par `\end{document}`. Il ne peut y avoir qu'une seule instruction `\begin{document}` par document sous peine d'erreur. S'il subsiste plusieurs instructions `\end{document}` dans le code, cela conduira l'arrêt de la compilation à la première instruction `\end{document}` appelée dans le code sans pour autant créer d'erreur.
@@ -88,6 +90,20 @@ et
 
 Le _frontmatter_ présente également les différentes listes de contenus référencés dans le document (table des matières, liste de figures, d'équation...). Selon les besoins, chaque liste peut être désactivée par l'ajout d'un `%` en début de ligne.
 
+### Chapitre d'introduction
+
 L'inclusion d'un chapitre d'introduction s'effectue avec l'instruction `\include{}`. Cette instruction est à initier dans LaTeX > input{file} et elle permet d'inclure du code venant d'une sous-programmation (ici un chapitre) qui sera repris en bloc tel quel à l'emplacement où cette instruction est appelée.
+Le chapitre d'introduction, s'il est nécessaire, peut prendre le nom qui se prête le mieux au contexte du document (préface, avant-propos...) mais l'intitulé du fichier inclus dans le fichier `master.tex` doit présenter la structure d'un fichier de chapitre : 
+
+`chap_x_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)` => chapitre
+
+## Mainmatter
+
+Dans cette sous-partie se retrouvent les différents éléments du document faisant partie intégrante du corps de document : 
+- marqueur de chapitre (`\Frametrue`) : le mainmatter présente des signets sur les côtés des pages
+- chapitre
+- annexe 
+
+
 
 
