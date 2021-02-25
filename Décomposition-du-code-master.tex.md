@@ -1,6 +1,6 @@
 Pour plus de clarté, le code est subdivisé en plusieurs parties, elles-même composées de plusieurs sous-parties.
  
-# Appel de la classe de document et de ses options 
+# Préambule 
 
 Partie du préambule dans laquelle seront paramètrés : 
 - classe du document : en l'occurence la classe [`memoir`](http://www.ctan.org/tex-archive/macros/latex/contrib/memoir/memman.pdf), sélectionnée car il s'agit de la classe la plus adaptée au format de document en terme de divisions, de disposition, d'agencement ou encore du paramètrage de la mise en page (nous n'allions par utiliser la classe `letter` pour rédiger un document de 80 pages).
@@ -20,17 +20,17 @@ Pour retrouver (ou vérifier) le chemin d'accès d'un fichier `.bib` sous forme 
 
 ![](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/texmaker_structure.png)
 
-# Données du document
+## Données du document
 
 Dans cette partie sont à renseigner les différents données nécessaire à l'identification d'un cours.
 
-## True/false
+### True/false
 
 Comme l'indique le commentaire de l'instruction `\formationtrue`, si celle-ci est laissée en l'état, la formation indiquée dans l'instruction `\formation{Formation}` quelques lignes plus loin apparait sur la page de titre et de couverture. Si on remplace cette instruction par `\formationfalse`, l'instruction n'apparait plus dans la page de titre et de couverture.
 
 Les instructions type '\xxxtrue' et '\xxxfalse' sont des macro-commandes booléennes supprimant généralement l'intitulé apparaissant dans l'instruction dans le document final et elles apparaitront tout au long du document.
 
-## Corps de métier
+### Corps de métier
 
 Chaque corps de métier aura transmis son blason "transparent", ainsi que son sigle, listés comme suit (à mettre à jour) : 
 
@@ -41,11 +41,11 @@ Chaque corps de métier aura transmis son blason "transparent", ainsi que son si
 
 Il s'agira d'indiquer dans les instructions correspondantes `\siglemetier{}` et `\siglemetierauteura/b/c/d{}` le sigle du corps de métier choisi dans le tableau ci-dessus. Cela appellera l'affichage du blason du corps de métier correspondant.
 
-## Auteur(s) du document
+### Auteur(s) du document
 
 L'instruction `\nombreauteur{}` permet de renseigner le nombre d'auteurs sur le document rédigé (auteur/co-auteur/correcteur) allant de 0 à 4. Il s'agit ensuite d'indiquer le nom et prénom des auteurs dans les blocs indiqués, ainsi que le sigle de son métier si il est affilié à un corps de métier. S'il n'en est affilié à aucun de référencé dans le tableau ci-dessus, contacter l'équipe pour y rajouter un blason ou, y indiquer le bloc `{nul}` à la place de `{choix}`
 
-## Type de média et découpage chapitre
+### Type de média et découpage chapitre
 
 L'instruction `\typemedia{}` permet de déterminer si le document compilé est destiné à un usage multimédia, bloc `{screen}`, ou à des fins d'impression, bloc `{paper}`. Cette instruction réorganise le document au niveau de la disposition des pages. Aussi, durant la rédaction pourront être insérés des éléments graphiques ou multimédias avec des versions statique/animé et image/vidéo selon la déclinaison du document déterminé par cette instruction.
 
@@ -53,7 +53,7 @@ L'instruction `\decoupagechapitre{}` a une incidence sur les marqueurs de chapit
 
 <img src="https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/master_exemple_marqueur.png" width="600"/>
 
-# Index
+### Index
 
 L'instruction `\makeindex` appelle un index classique et l'instruction générique `\makeindex[name=theme_X,title=Index des noms du appelle un index sur une thématique particulière au choix.
 
