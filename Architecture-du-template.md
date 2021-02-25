@@ -7,7 +7,7 @@ Ce dossier présente une arborescence s'articulant autour de trois documents :
 - `matiere` : ce dossier regroupe l'exemple d'arborescence type d'une _matière_ (par exemple physique), qui va contenir les dossiers `cours` et `cours_diaporama` (par exemple resistance_materiaux_diaporama). 
 	- `cours` et `cours_diaporama` : ces deux dossiers contiennent deux codes de départ  ainsi que les chapitres contenant les programmations types d'éléments spécifiques. **C'est dans ces deux dossiers que seront ajoutés tous les fichiers liés à la rédaction d'une matière _(pas de sous-dossier)_** : 
 		- `master.tex` : code maitre contenant toutes les sous-programmations
-		- `MWE.tex` : MinimalWorkEnvironnement destiné à la rédaction de sous-programmation sur Texmaker via la commande `Fichier > Nouveau en copiant à partir d'un document existant` 
+		- `MWE.tex` : MinimalWorkEnvironnement destiné à la rédaction de sous-programmation sur Texmaker, utilisé via la commande `Fichier > Nouveau en copiant à partir d'un document existant` 
 - `fichiers_github` : ce dossier regroupe tous les éléments graphiques utilisés pour le `.readme` et le wiki de ce dépôt sur Github, il ne servira pas pour la suite.
 
 # Nomenclature
