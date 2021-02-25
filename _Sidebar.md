@@ -8,4 +8,5 @@
 ## Cours
 - [Structure du code master.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Structure-du-code-master.tex)
 - [Décomposition du code master.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Décomposition-du-code-master.tex)
+- [Structure et usage du code MWE.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Structure-et-usage-du-code-MWE.tex)
 # Recueil de programmation
