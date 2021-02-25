@@ -24,11 +24,6 @@ Pour retrouver (ou vérifier) le chemin d'accès d'un fichier `.bib` sous forme 
 
 Dans cette partie sont à renseigner les différents données nécessaire à l'identification d'un cours.
 
-## Tocdepth
-
-L'instruction `\setcounter{tocdepth}{}`permet de définir 
-
-
 ## True/false
 
 Comme l'indique le commentaire de l'instruction `\formationtrue`, si celle-ci est laissée en l'état, la formation indiquée dans l'instruction `\formation{Formation}` quelques lignes plus loin apparait sur la page de titre et de couverture. Si on remplace cette instruction par `\formationfalse`, l'instruction n'apparait plus dans la page de titre et de couverture.
