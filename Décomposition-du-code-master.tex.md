@@ -53,6 +53,10 @@ L'instruction `\decoupagechapitre{}` a une incidence sur les marqueurs de chapit
 
 <img src="https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/master_exemple_marqueur.png" width="600"/>
 
+# Index
+
+L'instruction `\makeindex` appelle un index classique et l'instruction générique `\makeindex[name=theme_X,title=Index des noms du appelle un index sur une thématique particulière au choix.
+
 # Corps du document
 
 Le corps du document débute systématiquement par l'instruction `\begin{document}` et se clôture systématiquement par `\end{document}`. Il ne peut y avoir qu'une seule instruction `\begin{document}` par document sous peine d'erreur. S'il subsiste plusieurs instructions `\end{document}` dans le code, cela conduira l'arrêt de la compilation à la première instruction `\end{document}` appelée dans le code sans pour autant créer d'erreur.
@@ -64,7 +68,7 @@ La classe `memoir` segmente le document en trois parties distinctes :
 
 ## Frontmatter
 
-Dans cette sous-partie se retrouvent les différents éléments du document ne faisant pas partie du corps de document : 
+Dans cette sous-partie se retrouvent les différents éléments du document ne faisant pas partie du corps de document. Elle contient le chapitre d'introduction non numéroté et sa pagination apparait en chiffres romains minuscules.
 
 - pas de marqueur de chapitre (`\Framefalse`) : le frontmatter ne présente pas de signets (appelés à l'aide de l'instruction `\Frametrue`)
 - page de couverture (`\pagecouverture`) : édition d'une page de couverture selon la trame graphique voulue par l'AOCDTF contenant les données du document renseignée auparavant. Elle peut être désactivée par l'ajout d'un `%` en début de ligne
@@ -92,18 +96,32 @@ Le _frontmatter_ présente également les différentes listes de contenus réfé
 
 ### Chapitre d'introduction
 
-L'inclusion d'un chapitre d'introduction s'effectue avec l'instruction `\include{}`. Cette instruction est à initier dans LaTeX > input{file} et elle permet d'inclure du code venant d'une sous-programmation (ici un chapitre) qui sera repris en bloc tel quel à l'emplacement où cette instruction est appelée.
+L'inclusion d'un chapitre d'introduction s'effectue avec l'instruction `\include{}`. Cette instruction est à initier dans `LaTeX > \include{file}` et elle permet d'inclure du code venant d'une sous-programmation (ici un chapitre) qui sera repris en bloc tel quel à l'emplacement où cette instruction est appelée dans le code `master.tex`.
 Le chapitre d'introduction, s'il est nécessaire, peut prendre le nom qui se prête le mieux au contexte du document (préface, avant-propos...) mais l'intitulé du fichier inclus dans le fichier `master.tex` doit présenter la structure d'un fichier de chapitre : 
 
 `chap_x_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)` => chapitre
 
 ## Mainmatter
 
-Dans cette sous-partie se retrouvent les différents éléments du document faisant partie intégrante du corps de document : 
-- marqueur de chapitre (`\Frametrue`) : le mainmatter présente des signets sur les côtés des pages
-- chapitre
-- annexe 
+Dans cette sous-partie se retrouvent les différents éléments du document faisant partie intégrante du corps de document. Elle contient les chapitre numérotés en nombre arabe, entouré d'un carré de la couleur du signet selon l'instruction `\Frametrue` en début de mainmatter et selon les instructions `\ChapFrame` en début de chaque chapitre, et les annexes numérotées en lettres romaines majuscules.
 
+L'inclusion d'un chapitre s'effectue avec l'instruction `\include{}`. Cette instruction est à initier dans `LaTeX > \include{file}` et elle permet d'inclure du code venant d'une sous-programmation (ici un chapitre) qui sera repris en bloc tel quel à l'emplacement où cette instruction est appelée dans le code `master.tex`.
+Le chapitre d'introduction, s'il est nécessaire, peut prendre le nom qui se prête le mieux au contexte du document (préface, avant-propos...) mais l'intitulé du fichier inclus dans le fichier `master.tex` doit présenter la structure d'un fichier de chapitre : 
+
+`chap_x_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)` => chapitre
+
+Pour les annexes, suite à l'instruction `\Framefalse` qui supprimera les signets de chapitre dans l'annexe. L'instruction `\appendix` appelle la partie Annexes du mainmatter, dont les chapitres seront numérotés en lettre romaine majuscule. L'instruction `\appendixpage` produira une page de séparation précédant les annexes.
+
+L'inclusion de chapitre d'annexe s'effectue de la même manière que l'inclusion d'un chapitre classique. Toutefois, l'intitulé du fichier inclus dans le fichier `master.tex` doit présenter la structure d'un fichier d'annexe : 
+
+`ann_A_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)` => chapitre
+
+## Backmatter
+
+Dans cette sous-partie se retrouvent les différents éléments du document faisant partie de la fin d'un document (bibliographie, conclusion...). Elle est numérotée en nombre arabe. 
+
+- apparition de l'index classique `\printindex` : appelle l'insertion de l'index à l'endroit de l'instruction suite au référencement exécuté durant la rédaction
+- apparition de l'index personnalisé `\printindex[theme_X]` : appelle l'insertion d'un index, personnalisé dans le préambule, à l'endroit de l'instruction suite au référencement exécuté durant la rédaction
 
 
 
