@@ -14,5 +14,5 @@ Il peut être décliné en deux version selon que l'on complète l'instruction `
 
 *Son moteur de compilation est `PDFLaTeX` pour une compilation simple ou `Compilation rapide` correctement paramétré pour une compilation complète avec extraction de la bibliographie.
 
-<img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_github/set2.png" width="75"/>
+<img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_github/set2.png" width="400"/>
 
