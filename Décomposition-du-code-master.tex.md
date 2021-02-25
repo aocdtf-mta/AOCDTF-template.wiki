@@ -120,8 +120,9 @@ L'inclusion de chapitre d'annexe s'effectue de la même manière que l'inclusion
 
 Dans cette sous-partie se retrouvent les différents éléments du document faisant partie de la fin d'un document (bibliographie, conclusion...). Elle est numérotée en nombre arabe. 
 
-- apparition de l'index classique `\printindex` : appelle l'insertion de l'index à l'endroit de l'instruction suite au référencement exécuté durant la rédaction
-- apparition de l'index personnalisé `\printindex[theme_X]` : appelle l'insertion d'un index, personnalisé dans le préambule, à l'endroit de l'instruction suite au référencement exécuté durant la rédaction
-
+- apparition de l'index classique (`\printindex`) : appelle l'insertion de l'index à l'endroit de l'instruction suite au référencement effectué durant la rédaction
+- apparition de l'index personnalisé (`\printindex[theme_X]`) : appelle l'insertion d'un index, personnalisé dans le préambule, à l'endroit de l'instruction suite au référencement effectué durant la rédaction
+- appel des clés de références (`\nocite{}`) : les blocs de cette instruction seront des clés d'appel de références situées dans les fichiers de code `.bib` appelé dans le préambule, qui n'auront pas été référencées durant la rédaction du document. Ces clés seront associées à une source bibliographique de provenance diverse qu'on identifiera avec une _clé_ choisie selon une nomenclature détaillée dans le chapitre XY. Cette clé est associée à toutes les informations concernant la source utilisée.
+- apparition de la bibliographie (`\printbibliography`) : appelle l'insertion de l'index à l'endroit de l'instruction suite au référencement effectué durant la rédaction et dans l'instruction `\nocite{}`
 
 
