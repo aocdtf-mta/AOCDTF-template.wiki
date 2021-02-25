@@ -44,6 +44,9 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 
 \decoupagechapitre{5} %espacement des marqueurs entre les différents chapitres (à régler en fin de rédaction) (5cm vaut un espacement équivalent à la hauteur du marqueur, une page ne peut en contenir que 5 avec cet espacement-la mais il est le plus équilibré)
 
+\makeindex %création d'index classique
+\makeindex[name=theme_X,title=Index des noms du thème X] %création d'index sur une thématique particulière
+
 %--------------------------------------
 %corps du document
 %--------------------------------------
@@ -138,6 +141,9 @@ Le code de `master.tex` ne contient finalement que les informations spécifiques
 	%--------------------------------------
 	%bibliographie
 	%--------------------------------------
+	
+	\printindex
+	\printindex[theme_X]
 
 	\nocite{AuteurAnnee, Organisme:Numeronorme-Annee, Site:abreviation} %instruction pour introduire les clés d'appel définissant des références bibliographiques avec leurs métadonnées dument renseigné dans une programme spécifique
 	
