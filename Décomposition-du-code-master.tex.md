@@ -24,6 +24,11 @@ Pour retrouver (ou vérifier) le chemin d'accès d'un fichier `.bib` sous forme 
 
 Dans cette partie sont à renseigner les différents données nécessaire à l'identification d'un cours.
 
+## Tocdepth
+
+L'instruction `\setcounter{tocdepth}{}`permet de définir 
+
+
 ## True/false
 
 Comme l'indique le commentaire de l'instruction `\formationtrue`, si celle-ci est laissée en l'état, la formation indiquée dans l'instruction `\formation{Formation}` quelques lignes plus loin apparait sur la page de titre et de couverture. Si on remplace cette instruction par `\formationfalse`, l'instruction n'apparait plus dans la page de titre et de couverture.
@@ -34,12 +39,10 @@ Les instructions type '\xxxtrue' et '\xxxfalse' sont des macro-commandes boolée
 
 Chaque corps de métier aura transmis son blason "transparent", ainsi que son sigle, listés comme suit (à mettre à jour) : 
 
-| Corps de métier  				| Sigle 		| Blason 	|
-| ------------- 				| ------------- 	| ------------- |
-| Technologies Associées  			| MTA  			| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_MTA.png" width="75"/>	|
-| Serruriers Métalliers Du Devoir 		| SMDD  		| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_SMDD.png" width="75"/>	|
-| aucun 					|  nul			| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_nul.png" width="75"/>	|
-| à choisir 					|  choix		| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_choix.png" width="75"/>	|
+| Corps de métier	| Sigle 	| Blason 	| Corps de métier	| Sigle 	| Blason 	|
+| ------------- 	| ------------- | ------------- | ------------- 	| ------------- | ------------- |
+| Technologies Associées  			| MTA  			| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_MTA.png" width="75"/>	| aucun 					|  nul			| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_nul.png" width="75"/>	|
+| Serruriers Métalliers Du Devoir 		| SMDD  		| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_SMDD.png" width="75"/>	| à choisir 					|  choix		| <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_multimedias/blason_choix.png" width="75"/>	|
 
 Il s'agira d'indiquer dans les instructions correspondantes `\siglemetier{}` et `\siglemetierauteura/b/c/d{}` le sigle du corps de métier choisi dans le tableau ci-dessus. Cela appellera l'affichage du blason du corps de métier correspondant.
 
@@ -49,6 +52,47 @@ L'instruction `\nombreauteur{}` permet de renseigner le nombre d'auteurs sur le 
 
 ## Type de média et découpage chapitre
 
-L'instruction `\typemedia{}` permet de déterminer si le document compilé est destiné à un usage multimédia, bloc `{screen}`, ou à des fins d'impression, bloc `{paper}`. Cette instruction réorganise le document au niveau de la disposition des page. Aussi, durant la rédaction pourront être insérés des éléments graphiques ou multimédias avec des versions statique/animé et image/vidéo selon la déclinaison du document déterminé par cette instruction.
+L'instruction `\typemedia{}` permet de déterminer si le document compilé est destiné à un usage multimédia, bloc `{screen}`, ou à des fins d'impression, bloc `{paper}`. Cette instruction réorganise le document au niveau de la disposition des pages. Aussi, durant la rédaction pourront être insérés des éléments graphiques ou multimédias avec des versions statique/animé et image/vidéo selon la déclinaison du document déterminé par cette instruction.
 
 L'instruction `\decoupagechapitre{}` a une incidence sur les marqueurs de chapitre apparaissant sur les côtés des chapitres du corps de document. Cette commande donne l'espace en centimètres entre les différents marqueurs de chapitre, à réajuster selon le nombre de chapitre.
+
+# Corps du document
+
+Le corps du document débute systématiquement par l'instruction `\begin{document}` et se clôture systématiquement par `\end{document}`. Il ne peut y avoir qu'une seule instruction `\begin{document}` par document sous peine d'erreur. S'il subsiste plusieurs instructions `\end{document}` dans le code, cela conduira l'arrêt de la compilation à la première instruction `\end{document}` appelée dans le code sans pour autant créer d'erreur.
+
+La classe `memoir` segmente le document en trois parties distinctes : 
+- frontmatter : préambule du document (introduction, page de couverture...)
+- mainmatter : corps du document (chapitre et annexe)
+- backmatter : conclusion, bibliographie et index
+
+## Frontmatter
+
+Dans cette sous-partie se retrouvent les différents éléments du document ne faisant pas partie du corps de document : 
+
+- pas de marqueur de chapitre (`\Framefalse`) : le frontmatter ne présente pas de signets (appelés à l'aide de l'instruction `\Frametrue`)
+- page de couverture (`\pagecouverture`) : édition d'une page de couverture selon la trame graphique voulue par l'AOCDTF contenant les données du document renseignée auparavant. Elle peut être désactivée par l'ajout d'un `%` en début de ligne
+- page titre (`\pagetitre`) : édition d'une page de titre selon la trame graphique voulue par l'AOCDTF contenant les données du document renseignées auparavant. Elle peut être désactivée par l'ajout d'un `%` en début de ligne
+- marqueur chapitre (`\marqueurchapitre`) : édition de signets sur les bords du document dans son ensemble selon la trame graphique voulue par l'AOCDTF contenant les données du document renseignée auparavant. Ils peut être désactivés par l'ajout d'un `%` en début de ligne
+- déclinaison de sortie (`\media`) : l'instruction `\typemedia` renseignée ci-dessus permet justement de modifier la disposition du document selon le format voulu (papier ou multimédia) avec l'instruction `\media`. Le format papier `{paper}` va produire un document PDF suivant une disposition double face avec début de chapitre sur la page de gauche imprimable en livre, tandis que le format écran `{screen}` produira un document PDF avec une disposition simple et début de chapitre sur n'importe quelle page.
+
+```bash
+\media{\thetypemedia}{}{
+	\makeatletter
+	\setboolean{@twoside}{false}
+	\makeatother}
+```
+et 
+```bash
+	\media{\thetypemedia}{\openright}{}
+```
+
+- style de page (`\pagestyle{plain}`) : style de page avec en-tête et pied-de-page
+- disposition des page (`\openany`) : nouveau chapitre sur les pages gauches ou droites
+
+### Listes de contenus
+
+Le _frontmatter_ présente également les différentes listes de contenus référencés dans le document (table des matières, liste de figures, d'équation...). Selon les besoins, chaque liste peut être désactivée par l'ajout d'un `%` en début de ligne.
+
+L'inclusion d'un chapitre d'introduction s'effectue avec l'instruction `\include{}`. Cette instruction est à initier dans LaTeX > input{file} et elle permet d'inclure du code venant d'une sous-programmation (ici un chapitre) qui sera repris en bloc tel quel à l'emplacement où cette instruction est appelée.
+
+
