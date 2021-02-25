@@ -35,7 +35,7 @@ Ce code s'intitule `MWE.tex` (pour MinimalWorkEnvironnement) et sert de base pou
 Ce petit code permet d'aérer la structure d'un document ainsi que de faciliter la navigation dans l'ensemble de son code. Il permet de coder les éléments du document occupant un nombre conséquent de lignes (typiquement les figures codées) depuis un code `copier/coller` de ce code `MWE.tex` via la commande Texmaker `Fichier > Nouveau en copiant à partir d'un document existant`.
 
 Une fois cette sous-programmation codée et vérifiée, comme indiqué dans la première ligne de commentaire, il faut utiliser l'environnement `comment` pour mettre en commentaire les blocs du code pouvant causer un conflit lors de l'injection de ce code dans une programmation parente : 
-- avant '\documentclass{}' jusqu'à après `begin{document}`
+- avant `\documentclass{}` jusqu'à après `begin{document}`
 - mettre en commentaire `\end{document}`
 
 Suite à cette manipulation du code, on injecte ce bloc de code vierge de tout préambule dans sa programmation parente à l'aide de deux instructions similaire  : 
