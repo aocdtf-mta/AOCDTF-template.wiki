@@ -15,7 +15,7 @@ Ce dossier présente une arborescence s'articulant autour de trois documents :
 Pour conserver une cohérence dans l'organisation des fichiers, il convient de respecter une nomenclature concernant les dénominations des nouveaux fichiers, selon plusieurs règles :
 
 - **dans ce type de système documentaire, il faut _impérativement_ bannir les accents et les espaces (remplacés par des _) des noms de documents et fichiers.**
-- un _dossier_ contient un ensemble de fichiers et d'autres dossier, un _fichier_ est un ensemble de données regroupées (code, image, vidéo...)
+- un _dossier_ contient un ensemble de fichiers et/ou d'autres dossiers, un _fichier_ est un ensemble de données regroupées (code, image, vidéo...)
 - une _matière_ est la première division pédagogique d'une formation (mathématique, chimie, histoire...), un _cours_ est une subdivision d'une matière (chimie atomique, Renaissance...)
 - pour nommer le fichier du nouveau chapitre, tableau, figure... procéder comme suit avec différents sujets tels que : 
 	- chap_x_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => chapitre
