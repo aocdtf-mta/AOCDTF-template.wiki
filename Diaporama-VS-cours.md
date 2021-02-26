@@ -1,6 +1,6 @@
 # Généralités
 
-Pour les besoins pédagogiques, il est pertinent de pouvoir uniformiser des contenus théoriques complets ainsi que des diaporamas de présentations type Powerpoint. L'usage de LaTeX pour des présentation est un peu moins répandu mais tout aussi intéressant dans cet usage-là.
+Pour les besoins pédagogiques, il est pertinent de pouvoir uniformiser des documents type manuels théoriques complets ainsi que des diaporamas de présentations type Powerpoint. L'usage de LaTeX pour des présentation est un peu moins répandu mais tout aussi intéressant dans cette optique-là.
 
 Dans la pratique, les documents répondent aux mêmes exigences d'uniformité et de normalisations mais leurs usages sont complémentaires. 
 - cours théorique : support théorique complet balayant l'entièreté théorique du cours qu'il contient, séparé en un chapitres pour l'essentiel et annexes pour d'éventuelles précisions.
