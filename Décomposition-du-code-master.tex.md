@@ -108,13 +108,13 @@ Dans cette sous-partie se retrouvent les différents éléments du document fais
 L'inclusion d'un chapitre s'effectue avec l'instruction `\include{}`. Cette instruction est à initier dans `LaTeX > \include{file}` et elle permet d'inclure du code venant d'une sous-programmation (ici un chapitre) qui sera repris en bloc tel quel à l'emplacement où cette instruction est appelée dans le code `master.tex`.
 Le chapitre d'introduction, s'il est nécessaire, peut prendre le nom qui se prête le mieux au contexte du document (préface, avant-propos...) mais l'intitulé du fichier inclus dans le fichier `master.tex` doit présenter la structure d'un fichier de chapitre : 
 
-`chap_x_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)` => chapitre
+`chap_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)` => chapitre
 
 Pour les annexes, suite à l'instruction `\Framefalse` qui supprimera les signets de chapitre dans l'annexe. L'instruction `\appendix` appelle la partie Annexes du mainmatter, dont les chapitres seront numérotés en lettre romaine majuscule. L'instruction `\appendixpage` produira une page de séparation précédant les annexes.
 
 L'inclusion de chapitre d'annexe s'effectue de la même manière que l'inclusion d'un chapitre classique. Toutefois, l'intitulé du fichier inclus dans le fichier `master.tex` doit présenter la structure d'un fichier d'annexe : 
 
-`ann_A_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)` => chapitre
+`ann_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)` => chapitre
 
 ## Backmatter
 
