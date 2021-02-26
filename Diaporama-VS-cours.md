@@ -8,7 +8,7 @@ Dans la pratique, les documents répondent aux mêmes exigences d'uniformité et
 
 ## Cours
 
-Un document PDF de _cours_ est un document destiné à la lecture d'informations. Il doit compter un nombre variable de pages (d'une dizaine à une petite centaine tout compris) selon le sujet. Sa structure est claire et la navigation dans le document aisée, à l'aide de différents outils de référencement (liste de définitions, de tableaux, table des matières avec liens, index...).
+Un document PDF de _cours_ est un document destiné à la lecture d'informations. Il doit compter un nombre variable de pages format A4 (d'une dizaine à une petite centaine tout compris) selon le sujet. Sa structure est claire et la navigation dans le document aisée, à l'aide de différents outils de référencement (liste de définitions, de tableaux, table des matières avec liens, index...).
 
 Son objectif est de balayer tout le contenu théorique qu'on souhaite diffuser du cours dans ses chapitres et de donner des précisions techniques supplémentaires en annexes. Son contenu sera agrémenté de schémas, graphiques, figures, tableaux... dont l'unité graphique sera respectée à travers toutes les publications grâce au package AOCDTF et aux différents exemples de programmations-type détaillés dans le chapitre XY.
 
