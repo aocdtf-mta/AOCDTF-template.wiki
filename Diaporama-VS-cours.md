@@ -24,7 +24,7 @@ Il peut être décliné en deux version selon que l'on complète l'instruction `
 
 ## Diaporama
 
-Un document PDF de _diaporama de cours_ est un document destiné à la projection d'un _cours_ correspondant durant les temps d'enseignement. Il doit être rédigé dans un esprit de synthèse et comporter une _diapositive_ pour environ deux minutes de présentation.
+Un document PDF de _diaporama de cours_ est un document destiné à la projection de _diapositives_ (format de 128mmX96mm) concernant le sujet de cours correspondants durant les temps d'enseignement. Il doit être rédigé dans un esprit de synthèse et comporter une _diapositive_ pour environ deux minutes de présentation.
 Sa structure est donc synthétique et chronologique selon le déroulement du cours, avec une petite table des matière permettant d'avoir une vue d'ensemble de la présentation. Une _diapositive_ peut contenir plusieurs _slides_ permettant l'ajout d'éléments dans la même diapositive au fur et à mesure de sa présentation (voir exemple ci-dessous). 
 
 Tout comme les cours théoriques, les diaporamas peuvent être agrémentés de schémas, graphiques, figures, tableaux... dont l'unité graphique sera également respectée à travers toutes les publications grâce au package AOCDTF-diaporama et aux différents exemples de programmations-type détaillés dans le chapitre XY. Toutefois, ces éléments devront voir leur dimensions adaptées pour la projection sur un écran.
