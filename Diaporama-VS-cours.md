@@ -3,7 +3,7 @@
 Pour les besoins pédagogiques, il est pertinent de pouvoir uniformiser des contenus théoriques complets ainsi que des diaporamas de présentations type Powerpoint. L'usage de LaTeX pour des présentation est un peu moins répandu mais tout aussi intéressant dans cet usage-là.
 
 Dans la pratique, les documents répondent aux mêmes exigences d'uniformité et de normalisations mais leurs usages sont complémentaires. 
-- cours théorique : support théorique complet balayant l'entièreté théorique du cours qu'il contient, séparé en un chapitres pour l'essentiel et annexes pour les précisions. Il pourra être 
+- cours théorique : support théorique complet balayant l'entièreté théorique du cours qu'il contient, séparé en un chapitres pour l'essentiel et annexes pour d'éventuelles précisions.
 - diaporama : support d'enseignement projeté servant à aider le formateur lors de cours plutôt théoriques. Sa trame normalisée ne permet que d'inscrire sur chaque _diapositive_ un nombre limité de mots-clés, mais aussi une voir deux images, des schémas ou encore des vidéos.
 
 ## Cours
