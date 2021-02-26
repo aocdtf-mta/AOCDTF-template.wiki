@@ -16,7 +16,7 @@ Un document PDF de _cours_ est un document destiné à la lecture d'informations
 
 Il peut être décliné en deux version selon que l'on complète l'instruction `\typemedia{}` avec `screen` ou `paper`. Comme expliqué dans ce [chapitre](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Décomposition-du-code-master.tex), le _cours_ peut être compilé à des fins d'impression papier ou d'usage sur plateformes multimédia.
 
-**Son moteur de compilation est `PDFLaTeX` pour une compilation simple ou `Compilation rapide` correctement paramétré pour une compilation complète avec extraction de la bibliographie.**
+**Son moteur de compilation est `PDFLaTeX` pour une compilation simple ou `Compilation rapide` correctement paramétrée pour une compilation complète avec extraction de la bibliographie.**
 
 <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_github/set2.png" width="600"/>
 
