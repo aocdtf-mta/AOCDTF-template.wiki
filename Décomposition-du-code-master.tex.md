@@ -125,4 +125,8 @@ Dans cette sous-partie se retrouvent les différents éléments du document fais
 - appel des clés de références (`\nocite{}`) : les blocs de cette instruction seront des clés d'appel de références situées dans les fichiers de code `.bib` appelé dans le préambule, qui n'auront pas été référencées durant la rédaction du document. Ces clés seront associées à une source bibliographique de provenance diverse qu'on identifiera avec une _clé_ choisie selon une nomenclature détaillée dans le chapitre XY. Cette clé est associée à toutes les informations concernant la source utilisée.
 - apparition de la bibliographie (`\printbibliography`) : appelle l'insertion de l'index à l'endroit de l'instruction suite au référencement effectué durant la rédaction et dans l'instruction `\nocite{}`
 
+# Programmations type
+
+Les différents chapitres inclus dans le code `master.tex` contiennent l'ensemble (se voulant exhaustif) des codes spécifiques à certains éléments du document. Ces codes seront décryptés dans le chapitre XY de ce wiki.
+
 
