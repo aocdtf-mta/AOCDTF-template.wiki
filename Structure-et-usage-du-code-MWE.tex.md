@@ -4,10 +4,6 @@
 
 Ce code s'intitule `MWE.tex` (pour MinimalWorkEnvironnement) et sert de base pour les sous-programmations (voir sous-sous-programmations) à injecter ensuite dans les programmations "parentes". Elle contient le minimum d'instructions nécessaires pour compiler sans erreur un élément de document à l'aide du package ACODTF.
 
-## Données inutilisées
-
-Dans le préambule sont appelées deux instructions inutilisées, `\marqueurchapitre` et `\decoupagechapitre{1}`, qui ne sont là que pour éviter que le code ne produise d'erreur lors de la compilation servant à vérifier le résultat avant injection dans sa programmation "parente".
-
 ```bash
 %utiliser les environnement \begin{comment} \end{comment} pour mettre en commentaire le préambule une fois la programmation appelée dans le document maître (!ne pas oublier de mettre en commentaire \end{document}!)
 
@@ -35,6 +31,10 @@ Dans le préambule sont appelées deux instructions inutilisées, `\marqueurchap
 
 \end{document}
 ```
+
+## Données inutilisées
+
+Dans le préambule sont appelées deux instructions inutilisées, `\marqueurchapitre` et `\decoupagechapitre{1}`, qui ne sont là que pour éviter que le code ne produise d'erreur lors de la compilation servant à vérifier le résultat avant injection dans sa programmation "parente".
 
 # Usage
 
