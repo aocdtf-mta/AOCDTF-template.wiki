@@ -4,7 +4,7 @@ Pour les besoins pédagogiques, il est pertinent de pouvoir uniformiser des docu
 
 Dans la pratique, les documents répondent aux mêmes exigences d'uniformité et de normalisations mais leurs usages sont complémentaires. 
 - cours théorique : support théorique complet balayant l'entièreté théorique du cours qu'il contient, séparé en un chapitres pour l'essentiel et annexes pour d'éventuelles précisions.
-- diaporama : support d'enseignement projeté servant à aider le formateur lors de cours plutôt théoriques. Sa trame normalisée ne permet que d'inscrire sur chaque _diapositive_ un nombre limité de mots-clés, mais aussi une voir deux images, des schémas ou encore des vidéos.
+- diaporama : support d'enseignement projeté servant à aider le formateur lors de cours plutôt théoriques. Sa trame normalisée ne permet que d'inscrire un nombre limité de mots-clés sur chaque _diapositive_ , mais contenir aussi une voire deux images, des schémas ou encore des vidéos.
 
 ## Cours
 
