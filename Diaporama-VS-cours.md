@@ -8,11 +8,29 @@ Dans la pratique, les documents répondent aux mêmes exigences d'uniformité et
 
 ## Cours
 
-Un document PDF de _cours_ est un document qui doit compter un nombre variable de pages (d'une dizaine à une petite centaine tout compris) selon le sujet. Son objectif est de balayer tout le contenu théorique qu'on souhaite diffuser du cours dans ses chapitres et de donner des précisions techniques supplémentaires en annexes. Son contenu sera agrémenté de schémas, graphiques, figures, tableaux... dont l'unité graphique sera respectée à travers toutes les publications grâce au package AOCDTF et aux différents exemples de programmations-type détaillés dans le chapitre XY.
+Un document PDF de _cours_ est un document destiné à la lecture d'informations. Il doit compter un nombre variable de pages (d'une dizaine à une petite centaine tout compris) selon le sujet. Son objectif est de balayer tout le contenu théorique qu'on souhaite diffuser du cours dans ses chapitres et de donner des précisions techniques supplémentaires en annexes. Son contenu sera agrémenté de schémas, graphiques, figures, tableaux... dont l'unité graphique sera respectée à travers toutes les publications grâce au package AOCDTF et aux différents exemples de programmations-type détaillés dans le chapitre XY.
+
+<img src="https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/exemple_cours_1.png
+" width="400"/><img src="https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/exemple_cours_2.png
+" width="400"/>
 
 Il peut être décliné en deux version selon que l'on complète l'instruction `\typemedia{}` avec `screen` ou `paper`. Comme expliqué dans ce [chapitre](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Décomposition-du-code-master.tex), le _cours_ peut être compilé à des fins d'impression papier ou d'usage sur plateformes multimédia.
 
-*Son moteur de compilation est `PDFLaTeX` pour une compilation simple ou `Compilation rapide` correctement paramétré pour une compilation complète avec extraction de la bibliographie.
+**Son moteur de compilation est `PDFLaTeX` pour une compilation simple ou `Compilation rapide` correctement paramétré pour une compilation complète avec extraction de la bibliographie.**
 
 <img src="https://github.com/aocdtf-mta/AOCDTF-package/blob/main/fichiers_github/set2.png" width="600"/>
 
+## Diaporama
+
+Un document PDF de _diaporama de cours_ est un document destiné à la projection d'un _cours_ correspondant durant les temps d'enseignement. Il doit être rédigé dans un esprit de synthèse et comporter une _diapositive_ pour environ deux minutes de présentation. Une _diapositive_ peut contenir plusieurs _slides_ permettant l'ajout d'éléments dans la même diapositive au fur et à mesure de sa présentation.
+
+<img src="https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/exemple_diaporama.png" width="600"/>
+
+Pour cela, je renvoie vers deux tutoriel pouvant aiguiller sur la rédaction et la présentation d'un diaporama : 
+- [Réalisez un diaporama pour accompagner votre présentation](https://openclassrooms.com/fr/courses/5870121-realisez-un-diaporama-pour-accompagner-votre-presentation)
+- [Améliorez l'impact de vos présentations](https://openclassrooms.com/fr/courses/3013891-ameliorez-limpact-de-vos-presentations)
+
+S'agissant de supports de cours et non de supports de communication en entreprise, il conviendra de s'inspirer des ces tutoriels tout en les adaptant à leur usage.
+En pratique, un diaporama rédigé sur LaTeX ne permet pas autant de créativité qu'avec Powerpoint mais il garde l'avantage d'une cohérence graphique sur l'ensemble des diaporamas produits ainsi qu'une sobriété bienvenue. Son format de diffusion est le PDF, qui s'il est lu avec le bon [lecteur](https://get.adobe.com/fr/reader/), peut contenir des données multimédias pouvant grandement améliorer la qualité de la présentation tout en conservant la facilité d'usage et de diffusion inhérente au format PDF.
+
+**Son moteur de compilation est `LuaLaTeX`, ne pas oublier de le modifier sous peine d'erreur.**
