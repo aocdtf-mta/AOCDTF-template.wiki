@@ -50,7 +50,7 @@ Le _package_ est un ensemble de macro-commandes, appelé également _extension_ 
 
 ## Package AOCDTF
 
-Pour faciliter la lecture des documents produits pour l'AOCDTF, le package [_AOCDTF-package_](https://github.com/aocdtf-mta/AOCDTF-package) a été rédigé, il contient tous les autres packages nécessaires ainsi que tous les éléments de mise en page, de nouvelles macro-commandes et autres joyeusetés. Tout cela donnera aux publications rédigée avec le package AOCDTF-package une mise en forme personnalisée tout en restant dans le cadre des normes typographiques en vigueur.
+Pour faciliter la lecture des documents produits pour l'AOCDTF, le package [AOCDTF-package](https://github.com/aocdtf-mta/AOCDTF-package) a été rédigé, il contient tous les autres packages nécessaires ainsi que tous les instructions de mise en page, de nouvelles macro-commandes et autres joyeusetés. Tout cela donnera aux publications rédigée avec le package AOCDTF-package une mise en forme personnalisée tout en restant dans le cadre des normes typographiques en vigueur.
 
 Le fait d'utiliser un package propriétaire sur un dépôt Github dédié permet également de faire une passerelle entre stockage local et en ligne pour tenir à jour toutes les publications rédigées avec ce package. Une simple modification **validée après consultation** de l'extension [AOCDTF-package](https://github.com/aocdtf-mta/AOCDTF-package) combinée à extraction Git (instruction `pull`) en local suivi d'une re-compilation des fichiers `.tex` mettra à jour tous les documents.
 
