@@ -12,5 +12,5 @@
 - [Structure et usage du code MWE.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Structure-et-usage-du-code-MWE.tex)
 ## Diaporama de cours
 - [Structure et décomposition du code master.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Structure-et-décomposition-du-code-master.tex)
--[Structure et décomposition du code MWE.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Structure-et-décomposition-du-code-MWE.tex)
+- [Structure et décomposition du code MWE.tex](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Structure-et-décomposition-du-code-MWE.tex)
 # Recueil de programmation
