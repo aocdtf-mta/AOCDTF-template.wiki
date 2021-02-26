@@ -49,11 +49,9 @@ Dans la pratique, il n'existe pas de chapitre dans un diaporama mais une suite d
 \end{document}
 ```
 
-# Structure
+# Décomposition
 
 ## Préambule
-
-# Préambule 
 
 Partie du document dans laquelle seront paramètrés : 
 - classe du document : en l'occurence la classe [`Beamer`](http://tug.ctan.org/macros/latex/contrib/beamer/doc/beameruserguide.pdf), sélectionnée pour rédiger des documents au format diaporama.
@@ -61,11 +59,11 @@ Partie du document dans laquelle seront paramètrés :
 
 L'instruction `\PassOptionsToPackage{french}{translator}` permet de traduire les différents titres.
 
-## Données du document 
+### Données du document 
 
 Les données du document sont à renseigner de façon similaire aux [documents de cours](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Décomposition-du-code-master.tex). Il subsiste un peu moins d'informations à renseigner du fait du format se voulant un peu plus sobre.
 
-# Corps du document
+## Corps du document
 
 
 Tout comme dans la rédaction d'un cours, le corps du document débute systématiquement par l'instruction `\begin{document}` et se clôture systématiquement par `\end{document}`. Il ne peut y avoir qu'une seule instruction `\begin{document}` par document sous peine d'erreur. S'il subsiste plusieurs instructions `\end{document}` dans le code, cela conduira l'arrêt de la compilation à la première instruction `\end{document}` appelée dans le code sans pour autant créer d'erreur.
