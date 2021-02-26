@@ -86,7 +86,9 @@ Une diapositive débute par `\begin{frame}{Titre_diapositive}` et se clôture pa
 
 Un diaporama peut être divisé en section pour structurer la présentation avec l'instruction `\section{}`, c'est la division équivalente à une partie (`\part{}`) dans un document codé avec la classe `memoir`, c'est-à-dire que le nombre total de section doit pouvoir tenir sur la diapositive de table des matières (entre 6 et 7 selon la longueur du titre de section).
 
-Le restant des diapositives contient les programmations type, elles seront décryptées dans le chapitre XY.
+# Programmations type
+
+Les différentes diapositives incluses dans le code `master.tex` contiennent l'ensemble (se voulant exhaustif) des codes spécifiques à certains éléments du document. Ces codes seront décryptés dans le chapitre XY de ce wiki.
 
 
 
