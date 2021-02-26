@@ -32,10 +32,6 @@ Ce code s'intitule `MWE.tex` (pour MinimalWorkEnvironnement) et sert de base pou
 \end{document}
 ```
 
-## Données inutilisées
-
-Dans le préambule sont appelées deux instructions inutilisées, `\marqueurchapitre` et `\decoupagechapitre{1}`, qui ne sont là que pour éviter que le code ne produise d'erreur lors de la compilation servant à vérifier le résultat avant injection dans sa programmation "parente".
-
 # Usage
 
 Ce petit code permet d'aérer la structure d'un document ainsi que de faciliter la navigation dans l'ensemble de son code. Il permet de coder les éléments du document occupant un nombre conséquent de lignes (typiquement les figures codées) depuis un code `copier/coller` de ce code `MWE.tex` via la commande Texmaker `Fichier > Nouveau en copiant à partir d'un document existant`.
@@ -47,6 +43,10 @@ Une fois cette sous-programmation codée et vérifiée, comme indiqué dans la p
 Suite à cette manipulation du code, on injecte ce bloc de code vierge de tout préambule dans sa programmation parente à l'aide de deux instructions similaire  : 
 - `\include{file}` : instruction facilement exécutée depuis Texmaker `LaTeX > \include{file}`, qui permettra de retrouver le fichier de code dans un navigateur de fichier. L'instruction `\include{file}` est à utiliser lors de l'inclusion de chapitres en tant que sous-programmations en produisant un saut de page dans la programmation parente à l'endroit du document ou l'instruction est appelée.
 - `\input{file}` : instruction facilement exécutée depuis Texmaker `LaTeX > \input{file}`, qui permettra de retrouver le fichier de code dans un navigateur de fichier. L'instruction `\input{file}` est à utiliser lors de l'inclusion de figure, schéma, tableau... en tant que sous-programmations en insérant le code "fille" comme s'il s'agissait de lignes écrites dans la programmation parente à l'endroit du document ou l'instruction est appelée.
+
+## Données inutilisées
+
+Dans le préambule sont appelées deux instructions inutilisées, `\marqueurchapitre` et `\decoupagechapitre{1}`, qui ne sont là que pour éviter que le code ne produise d'erreur lors de la compilation servant à vérifier le résultat avant injection dans sa programmation "parente".
 
 ## Erreur fréquente
 
