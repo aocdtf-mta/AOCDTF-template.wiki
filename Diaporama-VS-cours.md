@@ -32,7 +32,7 @@ Pour cela, je renvoie vers deux tutoriel pouvant aiguiller sur la rédaction et 
 - [Réalisez un diaporama pour accompagner votre présentation](https://openclassrooms.com/fr/courses/5870121-realisez-un-diaporama-pour-accompagner-votre-presentation)
 - [Améliorez l'impact de vos présentations](https://openclassrooms.com/fr/courses/3013891-ameliorez-limpact-de-vos-presentations)
 
-S'agissant de supports de cours et non de supports de communication en entreprise, il conviendra de s'inspirer des ces tutoriels tout en les adaptant à leur usage.
+S'agissant de supports de cours et non de supports de communication en entreprise, il conviendra de s'inspirer des ces tutoriels tout en les adaptant à l'usage axé pédagogie.
 En pratique, un diaporama rédigé sur LaTeX ne permet pas autant de créativité qu'avec Powerpoint mais il garde l'avantage d'une cohérence graphique sur l'ensemble des diaporamas produits ainsi qu'une sobriété bienvenue. Son format de diffusion est le PDF, qui s'il est lu avec le bon [lecteur](https://get.adobe.com/fr/reader/), peut contenir des données multimédias pouvant grandement améliorer la qualité de la présentation tout en conservant la facilité d'usage et de diffusion inhérente au format PDF.
 
 **Son moteur de compilation est `LuaLaTeX`, ne pas oublier de le modifier sous peine d'erreur.**
