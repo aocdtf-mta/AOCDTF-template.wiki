@@ -19,7 +19,7 @@ Pour l'installation de LaTeX et de son environnement de programmation, il convie
 
 3. Se référer au dépôt [AOCDTF-package](https://github.com/aocdtf-mta/AOCDTF-package) pour l'installation du package permettant d'initialiser sans accroc la compilation du canevas.
 
-4. Cloner ce dépôt (et les dépôts des formations sur lesquelles vous travaillez ainsi que le dépôt du [package-AOCDTF](https://github.com/aocdtf-mta/AOCDTF-package) à l'aide de l'application GitKraken au préalablement installée, importer le dépôt et créer une nouvelle branche nommée "Branche-votrenomdefamille".
+4. Cloner ce [dépôt](https://github.com/aocdtf-mta/AOCDTF-template), les dépôts des formations sur lesquelles vous travaillez ainsi que le dépôt [package-AOCDTF](https://github.com/aocdtf-mta/AOCDTF-package) à l'aide de l'application GitKraken au préalablement installée, importer le dépôt et créer une nouvelle branche nommée "Branche-votrenomdefamille".
 
 Ainsi, chaque programmeur possède une version _locale_ de chaque dépôt sur son ordinateur :
 - dossier `github` pour les formations et le template-AOCDTF
