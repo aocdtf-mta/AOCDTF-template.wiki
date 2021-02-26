@@ -18,9 +18,9 @@ Pour conserver une cohérence dans l'organisation des fichiers, il convient de r
 - un _dossier_ contient un ensemble de fichiers et/ou d'autres dossiers, un _fichier_ est un ensemble de données regroupées par un _format_ (code, image, vidéo...)
 - une _matière_ est la première division pédagogique d'une formation (mathématique, chimie, histoire...), un _cours_ est une subdivision d'une matière (chimie atomique, Renaissance...)
 - pour nommer le fichier du nouveau chapitre, tableau, figure... procéder comme suit avec différents sujets tels que : 
-	- chap_x_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => chapitre
-	- ann_A_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => annexe
-	- sec_xx_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => section (rare)
+	- chap_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => chapitre
+	- ann_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => annexe
+	- sec_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => section (rare)
 	- tab_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => tableau
 	- fig_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => figure
 	- eq_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) => équation
