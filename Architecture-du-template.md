@@ -1,4 +1,4 @@
-Dans ce chapitre sera abordé la structure générale du _template_ concernant le template. Y seront indiquées les étapes pour passer du template à l'initalisation d'une nouvelle formation et de nouveaux cours. Toutefois, nous n'entrerons pas dans les détails des programmations spécifiques et des choix typographiques, qui feront l'objet de chapitres distincts.
+Dans ce chapitre sera abordé la structure générale du _template_. Y seront indiquées les étapes pour passer du template à l'initalisation d'une nouvelle formation et de nouveaux cours. Toutefois, nous n'entrerons pas dans les détails des programmations spécifiques et des choix typographiques, qui feront l'objet de chapitres distincts.
 
 # Généralités
 
