@@ -54,4 +54,4 @@ Pour faciliter la lecture des documents produits pour l'AOCDTF, le dépôt [AOCD
 
 Le fait d'utiliser un package propriétaire sur un dépôt Github dédié permet également de faire une passerelle entre stockage local et en ligne pour tenir à jour toutes les publications rédigées avec ce package. Une simple modification **validée après consultation** du dépôt [AOCDTF-package](https://github.com/aocdtf-mta/AOCDTF-package) combinée à extraction Git (instruction `pull`) en local suivi d'une re-compilation des fichiers `.tex` mettra à jour tous les documents.
 
-Ce package contient donc le préambule commun à _toutes_ les publications pour l'AOCDTF, ainsi que des packages absents de la base de données CTAN.
+Ces packages contiennent donc le préambule commun à _toutes_ les publications pour l'AOCDTF, ainsi que des packages absents de la base de données CTAN.
