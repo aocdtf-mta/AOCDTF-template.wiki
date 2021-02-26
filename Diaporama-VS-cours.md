@@ -9,6 +9,7 @@ Dans la pratique, les documents répondent aux mêmes exigences d'uniformité et
 ## Cours
 
 Un document PDF de _cours_ est un document destiné à la lecture d'informations. Il doit compter un nombre variable de pages (d'une dizaine à une petite centaine tout compris) selon le sujet. Sa structure est claire et la navigation dans le document aisée, à l'aide de différents outils de référencement (liste de définitions, de tableaux, table des matières avec liens, index...).
+
 Son objectif est de balayer tout le contenu théorique qu'on souhaite diffuser du cours dans ses chapitres et de donner des précisions techniques supplémentaires en annexes. Son contenu sera agrémenté de schémas, graphiques, figures, tableaux... dont l'unité graphique sera respectée à travers toutes les publications grâce au package AOCDTF et aux différents exemples de programmations-type détaillés dans le chapitre XY.
 
 <img src="https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/exemple_cours_1.png
@@ -24,7 +25,9 @@ Il peut être décliné en deux version selon que l'on complète l'instruction `
 ## Diaporama
 
 Un document PDF de _diaporama de cours_ est un document destiné à la projection d'un _cours_ correspondant durant les temps d'enseignement. Il doit être rédigé dans un esprit de synthèse et comporter une _diapositive_ pour environ deux minutes de présentation.
-Sa structure est donc synthétique et chronologique selon le déroulement du cours, avec une petite table des matière permettant d'avoir une vue d'ensemble de la présentation. Une _diapositive_ peut contenir plusieurs _slides_ permettant l'ajout d'éléments dans la même diapositive au fur et à mesure de sa présentation (voir exemple ci-dessous). Tout comme les cours théorique, les diaporamas peuvent être agrémentés de schémas, graphiques, figures, tableaux... dont l'unité graphique sera également respectée à travers toutes les publications grâce au package AOCDTF-diaporama et aux différents exemples de programmations-type détaillés dans le chapitre XY. Toutefois, ces éléments devront voir leur dimensions adaptées pour la projection sur un écran.
+Sa structure est donc synthétique et chronologique selon le déroulement du cours, avec une petite table des matière permettant d'avoir une vue d'ensemble de la présentation. Une _diapositive_ peut contenir plusieurs _slides_ permettant l'ajout d'éléments dans la même diapositive au fur et à mesure de sa présentation (voir exemple ci-dessous). 
+
+Tout comme les cours théoriques, les diaporamas peuvent être agrémentés de schémas, graphiques, figures, tableaux... dont l'unité graphique sera également respectée à travers toutes les publications grâce au package AOCDTF-diaporama et aux différents exemples de programmations-type détaillés dans le chapitre XY. Toutefois, ces éléments devront voir leur dimensions adaptées pour la projection sur un écran.
 
 <img src="https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/exemple_diaporama_1.png" width="300"/><img src="https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/exemple_diaporama_2.png" width="300"/><img src="https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/exemple_diaporama_3.png" width="300"/>
 
