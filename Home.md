@@ -56,31 +56,6 @@ Un autre gros chantier à destination des rédacteurs sera la récupération et 
 
 
 
-
-
-
-
-
-## Rédaction de la programmation d'un nouveau cours
-
-1. Utiliser la programmation "document_maitre" seulement pour accueillir les appels de sous-programmation (chapitres, préambules, sous-programmation de mise en page...).
-
-2. Pour la rédaction de nouveaux chapitres ou de figure/tableaux complexes, créer une sous-programmation :
-    - en exécutant `fichier -> nouveau à partir d'un document existant` et sélectionner `MWE.tex` (Minimal Work Environnement);
-    - en enregistrant la sous-programmation dans le même dossier que le document maître du cours.
-
-3. pour nommer le fichier du nouveau chapitre, tableau, figure... , il faut respecter une nomenclature pour faciliter le classement des fichiers :
-    - objet_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis) avec objet =
-        
-        - chap_x_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)     => chapitre
-        - chap_A_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)     => annexe
-        - sec_xx_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)     => section
-        - tab_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)        => tableau
-        - fig_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)        => figure
-        - eq_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)         => équation
-		- graph_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)	=> graphique
-
-
 4. Si une sous-programmation demande une liste importante de fichiers spécifiques (image, données brutes...), regrouper ces fichiers dans un sous-dossier MAIS pas la sous-programmation en elle-même, pour regrouper toutes les programmations et sous-programmations dans un seul dossier. Cela permettra d'éviter les arborescences foireuses pour les appels de sous-programmation dans les programmations maitres :
     - se référer au cours déjà construits et validés pour les sous-programmations-types à suivre (tableau, figure, graphe...);
     - pour structurer son texte et les listes, se référer au cours déjà écrit et à la nomenclature approuvée tous ensemble avec entre autre (dès que vous éditez une nouvelle règle de nomenclature, consulter la team et l'écrire dans la liste suivante) :
