@@ -37,8 +37,8 @@ A la manière d'Aquis@v, des trames sous Microsoft Word sont remplies de contenu
 
 ## Programmeur
 
-Les programmeurs sous LaTeX seront issus des formations type BTS Electrotechnique car ce langage leur y sera enseignés, au même titre qu'on enseigne le langage _Ladder_. Conformément à la visée pédagogique voulue par l'institut des MTA, les étudiants pourront ainsi produire les divers documents demandés lors de ces formations (cours, dossier de fin d'étude...). Mais ils auront également le choix d'intégrer l'équipe de _publipostage_ interne à l'AOCDTF en vue d'alimenter les diverses formations de support pédagogiques qualitatifs.
-Ainsi, la démarche de production est interne à l'AOCDTF et les programmeurs pourront être mis aisément en relation avec les rédacteurs, ce qui peut fluidifier la publication de document.
+Les programmeurs sous LaTeX seront issus des formations type BTS Electrotechnique car ce langage leur y sera enseignés, au même titre qu'on enseigne le langage _Ladder_. Conformément à la visée pédagogique voulue par l'institut des MTA, les étudiants pourront ainsi produire les divers documents demandés lors de ces formations (cours pour la formation, travail de fin d'étude...). Mais ils auront également le choix d'intégrer l'équipe de _publipostage_ interne à l'AOCDTF en vue d'alimenter les diverses formations de support pédagogiques qualitatifs.
+Ainsi, la démarche de production est interne à l'AOCDTF et les programmeurs pourront être mis aisément en relation avec les rédacteurs, ce qui peut fluidifier la publication de documents.
 
 Un autre gros chantier à destination des rédacteurs sera la récupération et la mise à jours des cours d'Aquis@v eux aussi programmés sur LaTeX.
 
