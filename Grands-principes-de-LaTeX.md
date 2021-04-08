@@ -36,7 +36,7 @@ On remarquera également que ni la police, ni l'espacement des mots, ni la taill
 Au niveau de la nomenclature : 
 - instruction : appelé aussi _balise_, indiquée toujours après le symbole `\` et généralement clôturée par les symboles {} (contenant un bloc ou nom)
 - bloc : élément sur lequel agit généralement l'instruction, généralement indiqué entre les symboles { } 
-- paramètre : élément de paramétrage agissant sur une instruction, généralement indiqué entre les symbole []
+- paramètre : élément de paramétrage agissant sur une instruction, il est généralement généralement optionnel et indiqué entre les symbole [] souvent entre l'instruction et le bloc
 - environnement : instruction plus conséquente définissant un espace défini du corps de document (image, tableau, définition...), commençant toujours par `begin{}` et terminant toujours pas `\end{}`
 - commentaire : partie d'une ligne de code après le symbole `%` qui n'aura pas d'incidence sur le code
 
