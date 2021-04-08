@@ -13,7 +13,9 @@ Le code très basique suivant :
 %-------------------------------------- 
 \documentclass{article} %classe de document
 \usepackage[french]{babel} %package pour la rédaction en français
-
+%--------------------------------------
+%document
+%-------------------------------------- 
 \begin{document} %environnement de rédaction
 Bonjour, j'édite en \LaTeX{}!
 \end{document}
