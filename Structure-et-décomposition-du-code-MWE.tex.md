@@ -46,7 +46,7 @@ Suite à cette manipulation du code, on injecte ce bloc de code vierge de tout p
 
 ## Erreur fréquente
 
-L'oubli de mettre en commentaire le petit préambule produira une erreur lors de l'insertion de la sous-programmation dans son code "parent" car il y aura doublon d'instruction devant être unique par document (il ne peut pas y avoir deux classe de document). L'oublie de mettre en commentaire l'instruction `\end{document}` ne produira pas d'erreur mais arrêtera la compilation du document à cette instruction, négligeant tout le code qui suivra.
+L'oubli de mettre en commentaire le petit préambule produira une erreur lors de l'insertion de la sous-programmation dans son code "parent" car il y aura doublon d'instruction devant être unique par document (il ne peut pas y avoir deux classe de document appelée). L'oubli de mettre en commentaire l'instruction `\end{document}` ne produira pas d'erreur mais arrêtera la compilation du document à cette instruction, négligeant tout le code qui suivra, ce qui tronquera le document sortant.
 
 ## Lien Tikz
 
