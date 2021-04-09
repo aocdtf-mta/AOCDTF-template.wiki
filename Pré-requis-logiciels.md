@@ -23,7 +23,7 @@ Pour l'installation de LaTeX et de son environnement de programmation, il convie
 
 Ainsi, chaque programmeur possède une version _locale_ de chaque dépôt sur son ordinateur :
 - dossier `github` pour les formations et le template-AOCDTF
-- à l'emplacement spécifié dans son [`.readme`](https://github.com/aocdtf-mta/AOCDTF-package/blob/main/README.md) pour le [package-AOCDTF](https://github.com/aocdtf-mta/AOCDTF-package).
+- à l'emplacement spécifié dans son [.readme](https://github.com/aocdtf-mta/AOCDTF-package/blob/main/README.md) pour le [package-AOCDTF](https://github.com/aocdtf-mta/AOCDTF-package).
 
 Pour mettre à jour la base de données de Texlive via Texmaker, il ne faut pas oublier de passer par `Outils > Ouvrir un terminal` dans Texmaker et de suivre les instructions sur cette [page](https://fr.wikibooks.org/wiki/LaTeX/Installer_LaTeX), section _Installer des extensions supplémentaires_ .
 Il sera dès lors possible de mettre à jour sa branche en local pour ensuite l'exporter sur Github et ensuite l'injecter dans les versions locales de chaque programmeur si les modifications sont approuvées par tous. C'est le but de Git après tout.
