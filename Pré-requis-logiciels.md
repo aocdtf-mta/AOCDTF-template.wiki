@@ -7,7 +7,7 @@ Pour l'installation de LaTeX et de son environnement de programmation, il convie
 - [wiki](https://www.xm1math.net/doculatex/index.html) de l'éditeur de texte Texmaker
 
 
-2. Cette [documentation](https://vigou3.github.io/formation-latex-ul/) de l'université de Laval peut également servir pour la mise en route des outils suivants avec des vidéos explicatives sur Mac os X et Windows :
+2. Cette [documentation](https://vigou3.github.io/formation-latex-ul/) de l'université de Laval peut également servir pour la mise en route des outils suivants avec des vidéos explicatives sur macOS et Windows :
  - LaTeX avec la distribution [TexLive](https://www.tug.org/texlive/)
  - Editeur [Texmaker](https://www.xm1math.net/texmaker/index_fr.html)
  - Gestionnaire de dépôt Git [GitKraken](https://www.gitkraken.com)
