@@ -114,7 +114,7 @@ Pour les annexes, suite à l'instruction `\Framefalse` qui supprimera les signet
 
 L'inclusion de chapitre d'annexe s'effectue de la même manière que l'inclusion d'un chapitre classique. Toutefois, l'intitulé du fichier inclus dans le fichier `master.tex` doit présenter la structure d'un fichier d'annexe : 
 
-`ann_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)` => chapitre
+`ann_mot-clé-général_mot-clé-précis(_mot-clé-plus-précis)` => annexe
 
 ## Backmatter
 
