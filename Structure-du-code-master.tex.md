@@ -4,7 +4,7 @@ La rédaction d'un cours s'effectue sur une architecture dite _master/slave_. Po
 
 Ces sous-programmations seront principalement les chapitres, mais aussi des tableaux complexes, des animations... tous les codes trop longs pour être intégrés directement dans le corps de texte. En procédant ainsi, la navigation dans le code est d'autant plus facilitée qu'il ne faut ouvrir que le code `master.tex` pour avoir accès à tous les codes imbriqués dedans dans Texmaker.
 
-Le code de `master.tex` ne contient finalement que les informations spécifiques au cours (matière, cours, formation, auteur...), le type de document (screen ou paper) et les appels des sous-programmations dans lesquelles seront codé le contenu. Pour désactiver telle ou telle ligne de code, il faut mettre le code en commentaire à l'aide du symbole `%` : 
+Le code de `master.tex` ne contient finalement que les informations spécifiques au cours (matière, cours, formation, auteur...), le type de document (_screen_ ou _paper_) et les appels des sous-programmations dans lesquelles seront codé le contenu. Pour désactiver telle ou telle ligne de code, il faut mettre le code en commentaire à l'aide du symbole `%` : 
 
 ``` bash
 %--------------------------------------
