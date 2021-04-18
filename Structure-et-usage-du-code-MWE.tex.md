@@ -58,7 +58,7 @@ Ce code s'intitule `MWE.tex` (pour MinimalWorkEnvironnement) et sert de base pou
 
 Ce petit code permet d'aérer la structure d'un document ainsi que de faciliter la navigation dans l'ensemble de son code. Il permet de coder les éléments du document occupant un nombre conséquent de lignes (typiquement les figures codées) depuis un code `copier/coller` de ce code `MWE.tex` via la commande Texmaker `Fichier > Nouveau en copiant à partir d'un document existant`.
 
-La compilation de cette sous-programmation, qu'elle soit seule ou incluse dans une programmation parente, est automatiquement. Le package AOCDTF contient les commandes nécessaire pour mettre en commentaire le préambule des sous-programmation (ainsi que l'instruction `\end{document}. Cela évite ainsi tout conflit comme par exemple la déclaration en doublon de classe ou de package.
+La compilation de cette sous-programmation, qu'elle soit seule ou incluse dans une programmation parente, est automatique. Le package AOCDTF contient les commandes nécessaire pour mettre en commentaire le préambule des sous-programmation (ainsi que l'instruction `\end{document}) une fois injectée dans sa programmation parente. Cela évite ainsi tout conflit comme par exemple la déclaration en doublon de classe ou de package.
 
 Tout comme dans le code `master.tex`, l'instruction suivante permet de constater le résultat compilé selon l'usage du document :
 ```bash
