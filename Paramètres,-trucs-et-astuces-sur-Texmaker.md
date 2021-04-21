@@ -47,13 +47,6 @@ L'éditeur permet d'afficher la structure du code pour faciliter la navigation e
 L'éditeur facilite un travail en mode "master" avec un code contenant plusieurs "sous-code", permettant d'alléger grandement les différentes programmations (ce mode est détaillé dans ce [chapitre](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Architecture-du-template))
 ***
 
-![](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/texmaker_configuration.png)
-
-
-Il faut paramétrer dans les préférences une compilation multiple afin de produire un PDF contenant une bibliographie mise à jour
-`Préférences > Compil rapide > PDFLaTeX + Bib(la)TeX + PDFLaTeX (x2) + Voir Pdf`
-***
-
 ![](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/texmaker_log.png)
 
 Le _log_ d'erreur est dans la plupart des cas bien détaillé sur l'origine de l'erreur, cela peut éviter de s'arracher les cheveux sur une erreur introuvable
