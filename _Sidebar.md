@@ -3,6 +3,7 @@
 - [Architecture du projet global](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Architecture-du-projet-global)
 - [Pré-requis logiciel](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Pré-requis-logiciels)
 - [Paramètres, trucs et astuces sur Texmaker](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Paramètres,-trucs-et-astuces-sur-Texmaker)
+- [Configuration de l'outil bibliographique Biber](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Configuration-de-l'outil-bibliographique-Biber)
 # Prise en main du template
 - [Architecture du template](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Architecture-du-template)
 - [Diaporama VS cours](https://github.com/aocdtf-mta/AOCDTF-template/wiki/Diaporama-VS-cours)
