@@ -42,14 +42,56 @@ Ainsi, la démarche de production est interne à l'AOCDTF et les programmeurs po
 
 Un autre gros chantier à destination des rédacteurs sera la récupération et la mise à jours des cours d'Aquis@v eux aussi programmés sur LaTeX.
 
-
-
-
-
-
-
-
-
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
 
 
 
