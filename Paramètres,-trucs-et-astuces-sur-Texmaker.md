@@ -1,4 +1,4 @@
-*Configuration
+# Configuration
 
 Pour bien utiliser Texmaker, il convient de le paramètrer correctement. Pour commencer, il est nécessaire de remplacer la commande de compilation PDFLaTeX dans `Préférences -> Commandes -> PDFLaTeX` par : 
 
@@ -24,7 +24,7 @@ PdfLaTeX + Bib(la)tex + LaTeX (x2) + View PDF
 
 ![](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/texmaker_configuration.png)
 
-*Trucs et astuces
+# Trucs et astuces
 
 Voici quelques trucs et astuces pour faciliter grandement la programmation : 
 
