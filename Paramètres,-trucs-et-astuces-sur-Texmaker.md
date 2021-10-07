@@ -19,7 +19,8 @@ Pour plus de confort visuel, je suggère d'externaliser l'afficheur PDF sur l'ap
 
 Ensuite, il convient de configurer la compilation rapide `Préférences -> Compilation rapide` sur : 
 ```bash 
-PdfLaTeX + Bib(la)tex + LaTeX (x2) + View PDF4
+PdfLaTeX + Bib(la)tex + LaTeX (x2) + View PDF
+```
 
 ![](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/texmaker_configuration.png)
 
