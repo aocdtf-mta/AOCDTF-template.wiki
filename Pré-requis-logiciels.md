@@ -30,7 +30,7 @@ Une fois `pip` installé, y renseigner l'instruction :
 
 Redémarrer ensuite l'ordinateur.
 
-5. Cloner ce [dépôt](https://github.com/aocdtf-mta/AOCDTF-template), les dépôts des formations sur lesquelles vous travaillez ainsi que le dépôt [package-AOCDTF](https://github.com/aocdtf-mta/AOCDTF-package) à l'aide de l'application GitKraken au préalablement installée, importer le dépôt et créer une nouvelle branche nommée "Branche-votrenomdefamille".
+5. Cloner ce [dépôt](https://github.com/aocdtf-mta/AOCDTF-template), les dépôts des formations sur lesquelles vous travaillez ainsi que le dépôt [package-AOCDTF](https://github.com/aocdtf-mta/AOCDTF-package) à l'aide de l'application GitKraken au préalablement installée, importer le dépôt et créer une nouvelle branche nommée "prenomnom".
 
 Ainsi, chaque programmeur possède une version _locale_ de chaque dépôt sur son ordinateur :
 - dossier `github` pour les formations et le template-AOCDTF
