@@ -20,9 +20,14 @@ Pour l'installation de LaTeX et de son environnement de programmation, il convie
 
 3. Se référer au dépôt [AOCDTF-package](https://github.com/aocdtf-mta/AOCDTF-package) pour l'installation du package permettant d'initialiser sans accroc la compilation du canevas.
 
-4. Ouvrir une invite de commande en tant qu'administrateur - `cmd` dans la barre de recherche - pour y rentrer l'instruction : 
-`py -m ensurepip -- default-pip` 
-`py -m pip install Pygments`. 
+4. Ouvrir une invite de commande en tant qu'administrateur - `cmd` dans la barre de recherche - pour y renseigner l'instruction : 
+
+```py -m ensurepip -- default-pip``` 
+
+Une fois `pip` installé, y renseigner l'instruction : 
+
+```py -m pip install Pygments``` 
+
 Redémarrer ensuite l'ordinateur.
 
 5. Cloner ce [dépôt](https://github.com/aocdtf-mta/AOCDTF-template), les dépôts des formations sur lesquelles vous travaillez ainsi que le dépôt [package-AOCDTF](https://github.com/aocdtf-mta/AOCDTF-package) à l'aide de l'application GitKraken au préalablement installée, importer le dépôt et créer une nouvelle branche nommée "Branche-votrenomdefamille".
