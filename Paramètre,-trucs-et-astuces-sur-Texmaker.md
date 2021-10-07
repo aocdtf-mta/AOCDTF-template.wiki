@@ -1,5 +1,12 @@
 Une fois l'environnement LaTeX bien pris en main suite à l'installation de TeXlive et Texmaker, il convient de s'assurer que la compilation du template AOCDTF s'effectue sans erreur.
 
+Tout d'abord, il faut renseigner un nouveau `build` (instruction de compilation) prenant en compte de nouveau paramètre dans la co : 
+amande PDFLaTeX : 
+
+```"pdflatex" -synctex=1 -interaction=nonstopmode -shell-escape %.tex```
+
+![](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/build_pygment.png)
+
 Pour utiliser de manière efficace et gagner du temps avec l'éditeur de texte [Texmaker](https://www.xm1math.net/texmaker/index_fr.html),
 quelques petites subtilités sont à connaître : 
 
