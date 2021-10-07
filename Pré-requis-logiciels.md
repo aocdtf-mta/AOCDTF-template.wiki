@@ -17,6 +17,7 @@ Pour l'installation de LaTeX et de son environnement de programmation, il convie
  - Extracteur de données issues de graphiques [WebPlotDigitzer](https://automeris.io/WebPlotDigitizer/)
  - S'inscrire sur le site d'éditeur de dessin Tikz (code de dessin LaTeX) [Mathcha](https://www.mathcha.io/editor)
  - Installer [Python](https://www.python.org/downloads/)
+- Utiliser le lecteur de PDF [Acrobat Reader](https://get2.adobe.com/fr/reader/?cgen=QBWYPM5G&mv=other) pour l'affichage des PDFs sortis
 
 3. Se référer au dépôt [AOCDTF-package](https://github.com/aocdtf-mta/AOCDTF-package) pour l'installation du package permettant d'initialiser sans accroc la compilation du canevas.
 
