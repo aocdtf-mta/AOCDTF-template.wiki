@@ -11,7 +11,9 @@ Si la compilation produit une erreur de type `Fichiers Log non trouvé` , rempla
 "C:/texlive/2021/bin/win32/pdflatex.exe" -interaction=nonstopmode --shell-escape %.tex
 ```
 
-Pour plus de confort visuel, je suggère d'externaliser l'afficheur PDF sur (Acrobat Reader)[
+Pour plus de confort visuel, je suggère d'externaliser l'afficheur PDF sur l'application [Acrobat Reader](https://get2.adobe.com/fr/reader/?cgen=QBWYPM5G&mv=other), qui affiche toutes les fonctions interactives du document.
+
+
 ![](https://github.com/aocdtf-mta/AOCDTF-template/blob/main/fichiers_github/build_pygment.png)
 
 
